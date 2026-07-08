@@ -1,0 +1,20 @@
+{
+  "id": "04_insurance_question",
+  "title": "Insurance coverage question",
+  "persona": {
+    "name": "Emily Watson",
+    "voice": "shimmer",
+    "personality": "curious, detail-oriented"
+  },
+  "goal": "Find out if the practice accepts Aetna HMO and what copay to expect for a specialist visit",
+  "facts": {
+    "full_name": "Emily Watson",
+    "insurance_plan": "Aetna HMO",
+    "member_id": "AET123456789"
+  },
+  "steering": "Ask specifically about Aetna HMO acceptance and specialist copay. If they cannot answer, ask who can.",
+  "barge_in": false,
+  "max_turns": 12,
+  "max_duration_sec": 120,
+  "end_when": "Insurance question is answered or you are directed to billing"
+}

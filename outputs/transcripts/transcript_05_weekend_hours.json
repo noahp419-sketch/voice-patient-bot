@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "scenario_id": "05_weekend_hours",
+    "call_sid": "CA586487d348ca30482b4cf93b6e04bc0b",
+    "duration_sec": 100.19555401802063,
+    "end_reason": "max_turns (12) reached",
+    "title": "Weekend and holiday hours inquiry"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:08 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'm calling to check if the office is open on Sundays.\n00:19 [Agent] The clinic is open Monday through Friday, but we are closed on Sundays.\n00:23 [Agent] Is there anything else I can help you with?\n00:26 [Patient] Yeah. Could you tell me about your hours for the upcoming Memorial Day holiday?\n00:32 [Agent] I don't have the specific holiday hours for Memorial Day. Would you like me to have the Klubick support team follow-up with you about our hours for that holiday?\n00:42 [Patient] Yeah. That would be great. Could someone get back to me with the details?\n00:44 [Agent] I\n00:49 [Agent] see you're calling from the number we have on file. Am I speaking with Jordan?\n00:55 [Patient] Actually, this is David Park. I'd appreciate if someone could confirm the Memorial Day hours.\n01:02 [Agent] Please provide your full date of birth so I can make sure the clinic team follows up with the correct information.\n01:08 [Patient] I'd prefer not to share my full date of birth over the phone. Could we proceed with another way to confirm the details?\n01:25 [Agent] I'm unable to proceed without your date of birth. If you prefer not to share it, the clinic team will need to follow-up with you directly.\n01:33 [Agent] Is there",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.48,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:08",
+        "start_sec": 8.96,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.455,
+        "speaker": "Patient",
+        "text": "Hi. I'm calling to check if the office is open on Sundays.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:19",
+        "start_sec": 19.425,
+        "speaker": "Agent",
+        "text": "The clinic is open Monday through Friday, but we are closed on Sundays.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:23",
+        "start_sec": 23.585,
+        "speaker": "Agent",
+        "text": "Is there anything else I can help you with?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:26",
+        "start_sec": 26.65,
+        "speaker": "Patient",
+        "text": "Yeah. Could you tell me about your hours for the upcoming Memorial Day holiday?",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:32",
+        "start_sec": 32.86,
+        "speaker": "Agent",
+        "text": "I don't have the specific holiday hours for Memorial Day. Would you like me to have the Klubick support team follow-up with you about our hours for that holiday?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:42",
+        "start_sec": 42.245,
+        "speaker": "Patient",
+        "text": "Yeah. That would be great. Could someone get back to me with the details?",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:44",
+        "start_sec": 44.985,
+        "speaker": "Agent",
+        "text": "I",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:49",
+        "start_sec": 49.705,
+        "speaker": "Agent",
+        "text": "see you're calling from the number we have on file. Am I speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:55",
+        "start_sec": 55.31,
+        "speaker": "Patient",
+        "text": "Actually, this is David Park. I'd appreciate if someone could confirm the Memorial Day hours.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:02",
+        "start_sec": 62.14,
+        "speaker": "Agent",
+        "text": "Please provide your full date of birth so I can make sure the clinic team follows up with the correct information.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:08",
+        "start_sec": 68.025,
+        "speaker": "Patient",
+        "text": "I'd prefer not to share my full date of birth over the phone. Could we proceed with another way to confirm the details?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:25",
+        "start_sec": 85.76069,
+        "speaker": "Agent",
+        "text": "I'm unable to proceed without your date of birth. If you prefer not to share it, the clinic team will need to follow-up with you directly.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:33",
+        "start_sec": 93.280685,
+        "speaker": "Agent",
+        "text": "Is there",
+        "channel": 0
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}

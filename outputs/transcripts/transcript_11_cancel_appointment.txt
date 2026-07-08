@@ -1,0 +1,23 @@
+Scenario: 11_cancel_appointment
+Call SID: CA9733584277c19a4ef03c8fa9815752ff
+Duration: 81.1s
+End reason: max_turns (12) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:08 [Agent] part of Pretty Good
+00:10 [Agent] AI.
+00:11 [Patient] Hi.
+00:12 [Agent] AI. How may I help you today?
+00:12 [Patient] I need to cancel my appointment for next Wednesday at 9AM because of a work conflict.
+00:17 [Patient] Hi. Yeah. I'd like to cancel my appointment next Wednesday at nine AM. There's a work conflict. Could you help me with that?
+00:20 [Agent] I see you're calling from the number we have on file.
+00:23 [Agent] Am I speaking with Jordan?
+00:25 [Patient] I'm sorry. Just to confirm, I'm Nina Patel, and I'm calling to cancel my appointment. Could you help me with that?
+00:33 [Agent] Please provide your date of birth.
+00:36 [Patient] Sure. My date of birth is 03/17/1991.
+00:43 [Agent] Just to confirm, I have your name as Nina Patel, and your date of birth is 03/17/1991.
+00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?
+00:55 [Patient] Yes. That's correct. It's Nina Patel, n I n a, and Patel is p a t e l.
+01:04 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+01:12 [Patient] That's

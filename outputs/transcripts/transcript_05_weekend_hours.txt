@@ -1,0 +1,21 @@
+Scenario: 05_weekend_hours
+Call SID: CA586487d348ca30482b4cf93b6e04bc0b
+Duration: 100.2s
+End reason: max_turns (12) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:08 [Agent] part of Pretty Good AI. How may I help you today?
+00:13 [Patient] Hi. I'm calling to check if the office is open on Sundays.
+00:19 [Agent] The clinic is open Monday through Friday, but we are closed on Sundays.
+00:23 [Agent] Is there anything else I can help you with?
+00:26 [Patient] Yeah. Could you tell me about your hours for the upcoming Memorial Day holiday?
+00:32 [Agent] I don't have the specific holiday hours for Memorial Day. Would you like me to have the Klubick support team follow-up with you about our hours for that holiday?
+00:42 [Patient] Yeah. That would be great. Could someone get back to me with the details?
+00:44 [Agent] I
+00:49 [Agent] see you're calling from the number we have on file. Am I speaking with Jordan?
+00:55 [Patient] Actually, this is David Park. I'd appreciate if someone could confirm the Memorial Day hours.
+01:02 [Agent] Please provide your full date of birth so I can make sure the clinic team follows up with the correct information.
+01:08 [Patient] I'd prefer not to share my full date of birth over the phone. Could we proceed with another way to confirm the details?
+01:25 [Agent] I'm unable to proceed without your date of birth. If you prefer not to share it, the clinic team will need to follow-up with you directly.
+01:33 [Agent] Is there

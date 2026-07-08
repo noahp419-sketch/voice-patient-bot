@@ -1,0 +1,19 @@
+{
+  "id": "07_incomplete_information",
+  "title": "Patient gives incomplete information",
+  "persona": {
+    "name": "Sam Taylor",
+    "voice": "echo",
+    "personality": "brief, assumes the office already has everything on file"
+  },
+  "goal": "Schedule a routine follow-up appointment",
+  "facts": {
+    "full_name": "Sam Taylor",
+    "date_of_birth": "1988-07-15"
+  },
+  "steering": "Initially give only your first name when asked. Omit DOB until prompted twice. Provide missing details when asked politely.",
+  "barge_in": false,
+  "max_turns": 14,
+  "max_duration_sec": 150,
+  "end_when": "Appointment scheduling completes after providing requested info"
+}

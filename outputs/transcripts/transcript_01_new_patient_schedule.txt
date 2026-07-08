@@ -1,0 +1,25 @@
+Scenario: 01_new_patient_schedule
+Call SID: CAa4ca568e792ffa7d2cc30e96264e3b2c
+Duration: 119.4s
+End reason: max_turns (16) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:08 [Agent] part of Pretty Good AI. How may I help you today?
+00:13 [Patient] Hi.
+00:13 [Patient] I'm a new patient, and I'd like to schedule a general checkup for next week if possible.
+00:29 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:34 [Patient] Yes. That's right. My name is Jordan Smith. I'd like to set up an appointment for next week, preferably in the morning.
+00:42 [Agent] Thanks, Jordan. Please provide your date of birth.
+00:46 [Patient] Sure. It's 04/12/1990.
+00:53 [Agent] Thanks, Jordan. Just to confirm, you'd like to schedule a new patient consultation for a general checkup next week, preferably in the morning.
+01:01 [Agent] Is that correct?
+01:03 [Patient] Yes. That's correct. Could we find an appointment for a weekday morning next week?
+01:07 [Agent] Do you have a specific provider you'd like to see, or are you open to any available provider?
+01:12 [Patient] I'm open to any available provider as long as it's next week in the morning. Could we pin down a specific day and time?
+01:21 [Agent] Let me check morning availability for next week with any provider.
+01:24 [Agent] One moment.
+01:26 [Patient] Sure. Thank you. I'll stay on the line. Hi. I don't mind holding a little longer. But if it's easier, could we pick a specific day and time? That way I can plan my schedule.
+01:37 [Agent] It appears you already have a new patient consultation booked. I'm unable to schedule another of the same type. If you'd like to reschedule or cancel your existing appointment,
+01:47 [Agent] I can help with that. Would you like to make a change to your current appointment?
+01:51 [Patient] Actually

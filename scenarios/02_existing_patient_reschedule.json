@@ -1,0 +1,21 @@
+{
+  "id": "02_existing_patient_reschedule",
+  "title": "Existing patient rescheduling appointment",
+  "persona": {
+    "name": "Maria Gonzalez",
+    "voice": "shimmer",
+    "personality": "friendly, organized returning patient"
+  },
+  "goal": "Reschedule an existing appointment from Thursday to the following Monday afternoon",
+  "facts": {
+    "full_name": "Maria Gonzalez",
+    "date_of_birth": "1985-09-03",
+    "existing_appointment": "this Thursday at 2pm",
+    "preferred_new_time": "Monday afternoon next week"
+  },
+  "steering": "Explain you need to move your Thursday appointment. Be flexible if Monday afternoon is not available.",
+  "barge_in": false,
+  "max_turns": 14,
+  "max_duration_sec": 150,
+  "end_when": "Reschedule is confirmed or alternatives are agreed upon"
+}

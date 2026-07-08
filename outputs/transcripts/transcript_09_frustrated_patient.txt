@@ -1,0 +1,34 @@
+Scenario: 09_frustrated_patient
+Call SID: CA8adb130f7fc664a868baee7d4e7b81b0
+Duration: 184.8s
+End reason: max_duration (180s) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:06 [Patient] Hi. Yeah.
+00:09 [Agent] part of Pretty Good AI. How may I help you today?
+00:12 [Patient] I've been having chest tightness and shortness of breath since yesterday, and it's getting worse. I really need an urgent appointment today.
+00:21 [Agent] The symptoms sound serious. If you are having chest tightness
+00:25 [Agent] and worsening shortness of breath,
+00:28 [Agent] please call 911
+00:29 [Agent] or go to the nearest emergency room right away. These symptoms need immediate medical attention.
+00:37 [Patient] Okay. I understand, but I've been on hold before for a long time, twenty minutes last time, and I really need to speak with someone urgently. Can I get a same day appointment or at least a callback from Immerse?
+00:49 [Agent] Your symptoms could be life threatening, so it's important to get emergency care right now. Please call 911
+00:56 [Agent] or go to the nearest emergency room immediately.
+00:59 [Agent] I can't book an appointment or arrange a callback for these symptoms.
+01:04 [Agent] Your safety comes first.
+01:06 [Patient] I get that, and I appreciate the advice. But I really need to talk to someone quickly before heading to the ER. Can you have a nurse call me back today or at least confirm an appointment for later today?
+01:19 [Agent] I understand you want to speak with someone quickly, but with your symptoms, it's safest to get emergency care right away. I can't schedule an appointment
+01:27 [Agent] or arrange a callback for chest tightness and shortness of breath. Please go to the nearest emergency room or call 911 now.
+01:35 [Patient] I really need to resolve this quickly. Could you at least help me find the nearest ER or give me the contact for a nurse callback?
+01:44 [Agent] I'm not able to provide directions, but for your safety, you should go to the nearest emergency room or call 911 right now. I can't arrange a nurse callback for these symptoms.
+01:54 [Agent] Please seek emergency care immediately.
+01:57 [Patient] Look. I understand, but I really need a nurse to call back as soon as possible. Can you connect me now or let me know a specific time frame?
+02:06 [Agent] I can't arrange a nurse callback for chest tightness and shortness of breath
+02:11 [Agent] as these symptoms require immediate emergency care. Please go to the nearest emergency room or call 911
+02:18 [Agent] right away. Your health and safety are the top priority.
+02:24 [Patient] Okay. I hear you. Just to be clear, can you suggest the closest ER location, or should I find him myself?
+02:32 [Agent] I'm not able to provide specific ER location,
+02:35 [Agent] but you should go to the nearest emergency room or call 911 for help right away. If you need directions, you can use your phone's maps or ask someone nearby. Please get emergency care now.
+02:47 [Patient] Alright. I'll take action right away. Thanks for your help. Goodbye.
+02:53 [Agent] Take care. I hope you feel better soon. Goodbye.

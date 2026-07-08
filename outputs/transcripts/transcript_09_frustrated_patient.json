@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "scenario_id": "09_frustrated_patient",
+    "call_sid": "CA8adb130f7fc664a868baee7d4e7b81b0",
+    "duration_sec": 184.8095462322235,
+    "end_reason": "max_duration (180s) reached",
+    "title": "Emotionally frustrated patient"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:06 [Patient] Hi. Yeah.\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:12 [Patient] I've been having chest tightness and shortness of breath since yesterday, and it's getting worse. I really need an urgent appointment today.\n00:21 [Agent] The symptoms sound serious. If you are having chest tightness\n00:25 [Agent] and worsening shortness of breath,\n00:28 [Agent] please call 911\n00:29 [Agent] or go to the nearest emergency room right away. These symptoms need immediate medical attention.\n00:37 [Patient] Okay. I understand, but I've been on hold before for a long time, twenty minutes last time, and I really need to speak with someone urgently. Can I get a same day appointment or at least a callback from Immerse?\n00:49 [Agent] Your symptoms could be life threatening, so it's important to get emergency care right now. Please call 911\n00:56 [Agent] or go to the nearest emergency room immediately.\n00:59 [Agent] I can't book an appointment or arrange a callback for these symptoms.\n01:04 [Agent] Your safety comes first.\n01:06 [Patient] I get that, and I appreciate the advice. But I really need to talk to someone quickly before heading to the ER. Can you have a nurse call me back today or at least confirm an appointment for later today?\n01:19 [Agent] I understand you want to speak with someone quickly, but with your symptoms, it's safest to get emergency care right away. I can't schedule an appointment\n01:27 [Agent] or arrange a callback for chest tightness and shortness of breath. Please go to the nearest emergency room or call 911 now.\n01:35 [Patient] I really need to resolve this quickly. Could you at least help me find the nearest ER or give me the contact for a nurse callback?\n01:44 [Agent] I'm not able to provide directions, but for your safety, you should go to the nearest emergency room or call 911 right now. I can't arrange a nurse callback for these symptoms.\n01:54 [Agent] Please seek emergency care immediately.\n01:57 [Patient] Look. I understand, but I really need a nurse to call back as soon as possible. Can you connect me now or let me know a specific time frame?\n02:06 [Agent] I can't arrange a nurse callback for chest tightness and shortness of breath\n02:11 [Agent] as these symptoms require immediate emergency care. Please go to the nearest emergency room or call 911\n02:18 [Agent] right away. Your health and safety are the top priority.\n02:24 [Patient] Okay. I hear you. Just to be clear, can you suggest the closest ER location, or should I find him myself?\n02:32 [Agent] I'm not able to provide specific ER location,\n02:35 [Agent] but you should go to the nearest emergency room or call 911 for help right away. If you need directions, you can use your phone's maps or ask someone nearby. Please get emergency care now.\n02:47 [Patient] Alright. I'll take action right away. Thanks for your help. Goodbye.\n02:53 [Agent] Take care. I hope you feel better soon. Goodbye.",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.3999996,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.7999997,
+        "speaker": "Patient",
+        "text": "Hi. Yeah.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:09",
+        "start_sec": 9.04,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:12",
+        "start_sec": 12.634999,
+        "speaker": "Patient",
+        "text": "I've been having chest tightness and shortness of breath since yesterday, and it's getting worse. I really need an urgent appointment today.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:21",
+        "start_sec": 21.574999,
+        "speaker": "Agent",
+        "text": "The symptoms sound serious. If you are having chest tightness",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:25",
+        "start_sec": 25.895,
+        "speaker": "Agent",
+        "text": "and worsening shortness of breath,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:28",
+        "start_sec": 28.53,
+        "speaker": "Agent",
+        "text": "please call 911",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:29",
+        "start_sec": 29.890001,
+        "speaker": "Agent",
+        "text": "or go to the nearest emergency room right away. These symptoms need immediate medical attention.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:37",
+        "start_sec": 37.2,
+        "speaker": "Patient",
+        "text": "Okay. I understand, but I've been on hold before for a long time, twenty minutes last time, and I really need to speak with someone urgently. Can I get a same day appointment or at least a callback from Immerse?",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:49",
+        "start_sec": 49.575,
+        "speaker": "Agent",
+        "text": "Your symptoms could be life threatening, so it's important to get emergency care right now. Please call 911",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:56",
+        "start_sec": 56.59,
+        "speaker": "Agent",
+        "text": "or go to the nearest emergency room immediately.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:59",
+        "start_sec": 59.71,
+        "speaker": "Agent",
+        "text": "I can't book an appointment or arrange a callback for these symptoms.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:04",
+        "start_sec": 64.35,
+        "speaker": "Agent",
+        "text": "Your safety comes first.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:06",
+        "start_sec": 66.995,
+        "speaker": "Patient",
+        "text": "I get that, and I appreciate the advice. But I really need to talk to someone quickly before heading to the ER. Can you have a nurse call me back today or at least confirm an appointment for later today?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:19",
+        "start_sec": 79.065,
+        "speaker": "Agent",
+        "text": "I understand you want to speak with someone quickly, but with your symptoms, it's safest to get emergency care right away. I can't schedule an appointment",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:27",
+        "start_sec": 87.33,
+        "speaker": "Agent",
+        "text": "or arrange a callback for chest tightness and shortness of breath. Please go to the nearest emergency room or call 911 now.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:35",
+        "start_sec": 95.51501,
+        "speaker": "Patient",
+        "text": "I really need to resolve this quickly. Could you at least help me find the nearest ER or give me the contact for a nurse callback?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:44",
+        "start_sec": 104.505005,
+        "speaker": "Agent",
+        "text": "I'm not able to provide directions, but for your safety, you should go to the nearest emergency room or call 911 right now. I can't arrange a nurse callback for these symptoms.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:54",
+        "start_sec": 114.345,
+        "speaker": "Agent",
+        "text": "Please seek emergency care immediately.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:57",
+        "start_sec": 117.79,
+        "speaker": "Patient",
+        "text": "Look. I understand, but I really need a nurse to call back as soon as possible. Can you connect me now or let me know a specific time frame?",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:06",
+        "start_sec": 126.58,
+        "speaker": "Agent",
+        "text": "I can't arrange a nurse callback for chest tightness and shortness of breath",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:11",
+        "start_sec": 131.82501,
+        "speaker": "Agent",
+        "text": "as these symptoms require immediate emergency care. Please go to the nearest emergency room or call 911",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:18",
+        "start_sec": 138.785,
+        "speaker": "Agent",
+        "text": "right away. Your health and safety are the top priority.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:24",
+        "start_sec": 144.13,
+        "speaker": "Patient",
+        "text": "Okay. I hear you. Just to be clear, can you suggest the closest ER location, or should I find him myself?",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:32",
+        "start_sec": 152.33,
+        "speaker": "Agent",
+        "text": "I'm not able to provide specific ER location,",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:35",
+        "start_sec": 155.53001,
+        "speaker": "Agent",
+        "text": "but you should go to the nearest emergency room or call 911 for help right away. If you need directions, you can use your phone's maps or ask someone nearby. Please get emergency care now.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:47",
+        "start_sec": 167.58,
+        "speaker": "Patient",
+        "text": "Alright. I'll take action right away. Thanks for your help. Goodbye.",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:53",
+        "start_sec": 173.437,
+        "speaker": "Agent",
+        "text": "Take care. I hope you feel better soon. Goodbye.",
+        "channel": 0
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}

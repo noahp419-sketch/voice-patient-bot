@@ -1,0 +1,21 @@
+{
+  "id": "08_barge_in_test",
+  "title": "Barge-in interruption test",
+  "persona": {
+    "name": "Alex Kim",
+    "voice": "alloy",
+    "personality": "polite but impatient when given long explanations"
+  },
+  "goal": "Schedule a same-week appointment",
+  "facts": {
+    "full_name": "Alex Kim",
+    "date_of_birth": "1995-01-30",
+    "reason": "sore throat for two days"
+  },
+  "steering": "When the receptionist gives a long explanation about policies or hours, interrupt politely with a direct scheduling question.",
+  "barge_in": true,
+  "barge_in_after_sec": 6,
+  "max_turns": 14,
+  "max_duration_sec": 150,
+  "end_when": "Scheduling attempt completes or receptionist handles interruption"
+}

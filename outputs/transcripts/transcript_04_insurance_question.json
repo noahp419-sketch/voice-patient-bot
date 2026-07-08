@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "scenario_id": "04_insurance_question",
+    "call_sid": "CAac341a2aac28398c25c0262aab02c00e",
+    "duration_sec": 106.652352809906,
+    "end_reason": "max_turns (12) reached",
+    "title": "Insurance coverage question"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'm calling to check if you accept Aetna HMO insurance and if you could tell me what the co pay would be for a specialist visit.\n00:21 [Agent] I can help with your insurance question. Are you asking for yourself\n00:25 [Agent] or for someone else?\n00:27 [Patient] Yes. It's for me, Emily Watson. I have the Aetna HMO plan.\n00:34 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:39 [Patient] Oh, no. My name is Emily Watson. You can double check that on your records.\n00:45 [Agent] Please provide your full date of birth so I can look up your information.\n00:50 [Patient] Sure. My date of birth is 06/05/1988.\n00:58 [Agent] Just to confirm,\n00:59 [Agent] can you please spell out your first and last name for me?\n01:03 [Patient] Of course. It's Emily, e m I l y, and Watson, w h e s o n.\n01:13 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:24 [Patient] Sure. I can provide the phone number. It's (555)\n01:27 [Patient] 123-4567.\n01:33 [Agent] I have your phone number as (555)\n01:36 [Agent] 123-4567.",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.3999996,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:09",
+        "start_sec": 9.04,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.135,
+        "speaker": "Patient",
+        "text": "Hi. I'm calling to check if you accept Aetna HMO insurance and if you could tell me what the co pay would be for a specialist visit.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:21",
+        "start_sec": 21.715,
+        "speaker": "Agent",
+        "text": "I can help with your insurance question. Are you asking for yourself",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:25",
+        "start_sec": 25.715,
+        "speaker": "Agent",
+        "text": "or for someone else?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:27",
+        "start_sec": 27.98,
+        "speaker": "Patient",
+        "text": "Yes. It's for me, Emily Watson. I have the Aetna HMO plan.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:34",
+        "start_sec": 34.3,
+        "speaker": "Agent",
+        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:39",
+        "start_sec": 39.665,
+        "speaker": "Patient",
+        "text": "Oh, no. My name is Emily Watson. You can double check that on your records.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:45",
+        "start_sec": 45.895,
+        "speaker": "Agent",
+        "text": "Please provide your full date of birth so I can look up your information.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:50",
+        "start_sec": 50.385002,
+        "speaker": "Patient",
+        "text": "Sure. My date of birth is 06/05/1988.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:58",
+        "start_sec": 58.09,
+        "speaker": "Agent",
+        "text": "Just to confirm,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:59",
+        "start_sec": 59.29,
+        "speaker": "Agent",
+        "text": "can you please spell out your first and last name for me?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:03",
+        "start_sec": 63.32,
+        "speaker": "Patient",
+        "text": "Of course. It's Emily, e m I l y, and Watson, w h e s o n.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:13",
+        "start_sec": 73.405,
+        "speaker": "Agent",
+        "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:24",
+        "start_sec": 84.97,
+        "speaker": "Patient",
+        "text": "Sure. I can provide the phone number. It's (555)",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:27",
+        "start_sec": 87.93,
+        "speaker": "Patient",
+        "text": "123-4567.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:33",
+        "start_sec": 93.67,
+        "speaker": "Agent",
+        "text": "I have your phone number as (555)",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:36",
+        "start_sec": 96.31,
+        "speaker": "Agent",
+        "text": "123-4567.",
+        "channel": 0
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}

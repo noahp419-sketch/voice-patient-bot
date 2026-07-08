@@ -1,0 +1,22 @@
+{
+  "id": "03_medication_refill",
+  "title": "Medication refill request",
+  "persona": {
+    "name": "Robert Chen",
+    "voice": "echo",
+    "personality": "matter-of-fact, busy professional"
+  },
+  "goal": "Request a refill for lisinopril 10mg",
+  "facts": {
+    "full_name": "Robert Chen",
+    "date_of_birth": "1978-02-20",
+    "medication": "lisinopril 10mg",
+    "pharmacy": "CVS on Main Street",
+    "last_refill": "about 3 months ago"
+  },
+  "steering": "Ask for a standard refill sent to your pharmacy. Provide DOB when asked.",
+  "barge_in": false,
+  "max_turns": 12,
+  "max_duration_sec": 120,
+  "end_when": "Refill request is submitted or receptionist explains required next steps"
+}

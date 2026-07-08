@@ -1,0 +1,28 @@
+Scenario: 07_incomplete_information
+Call SID: CAb04c7b43b889c6a643ccbc795c2e3454
+Duration: 123.7s
+End reason: max_turns (14) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:09 [Agent] part of Pretty Good AI. How may I help you today?
+00:13 [Patient] Hi. I'd like to schedule a routine follow-up appointment, please.
+00:19 [Agent] I see you're calling from the number we have on file.
+00:22 [Agent] Are you speaking with Jordan?
+00:24 [Patient] No. This is Sam Taylor.
+00:32 [Agent] Please provide your full date of birth.
+00:35 [Patient] Sure. It's 07/15/1988.
+00:41 [Agent] Just to confirm, could you please spell your first and last name for me?
+00:46 [Patient] Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.
+00:56 [Agent] Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+01:08 [Patient] My number you should have on file, but the date of birth is 07/15/1988,
+01:13 [Patient] if that helps.
+01:18 [Agent] I have your phone number as (573)
+01:20 [Agent] 648-4272.
+01:25 [Agent] And your date of birth as 07/15/1988.
+01:29 [Agent] Is that correct?
+01:30 [Patient] Yes. That's correct.
+01:35 [Patient] Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?
+01:43 [Agent] I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.
+01:51 [Agent] Connecting you to a representative.
+01:53 [Agent] Please wait.

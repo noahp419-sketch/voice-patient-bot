@@ -1,0 +1,27 @@
+Scenario: 02_existing_patient_reschedule
+Call SID: CA40246cc4604ee9f150c6a4a31922b099
+Duration: 123.3s
+End reason: max_turns (14) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:08 [Agent] part of Pretty Good AI. How may I help you today?
+00:12 [Patient] Hi. Thanks for taking my call. I need to reschedule my appointment from this Thursday afternoon to next Monday afternoon.
+00:21 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:26 [Patient] Oh, hi. I'm actually Maria Gonzales. I just need to reschedule my appointment from Thursday to Monday afternoon.
+00:30 [Agent] Please provide your full date of birth.
+00:33 [Patient] Sure. It's nineteen eighty five zero nine zero three.
+00:41 [Agent] Just to confirm, I have your name as Maria Gonzalez
+00:45 [Agent] and your date of birth as 09/03/1985.
+00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?
+00:54 [Patient] Of course. It's n a r I a, and Gonzales is g o n z a l e z.
+01:03 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?
+01:17 [Patient] Yes. That would be great. The phone number is 555-0123.
+01:27 [Agent] I have your phone number as 555-0123
+01:31 [Agent] and your date of birth as 09/03/1985.
+01:35 [Agent] Is that correct? If so, I'll continue.
+01:38 [Agent] If not, please let me know the correct details.
+01:41 [Patient] Yes. That's correct.
+01:43 [Patient] Please go ahead.
+01:48 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.
+01:56 [Patient] Sure. Take your

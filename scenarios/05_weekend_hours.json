@@ -1,0 +1,20 @@
+{
+  "id": "05_weekend_hours",
+  "title": "Weekend and holiday hours inquiry",
+  "persona": {
+    "name": "David Park",
+    "voice": "alloy",
+    "personality": "casual, hoping for convenience"
+  },
+  "goal": "Ask if the office is open on Sunday and about upcoming holiday hours",
+  "facts": {
+    "full_name": "David Park",
+    "preferred_visit": "Sunday morning around 10am",
+    "upcoming_holiday": "Memorial Day"
+  },
+  "steering": "First ask about Sunday hours, then ask about Memorial Day. If they offer Sunday, express interest but do not insist if told closed.",
+  "barge_in": false,
+  "max_turns": 12,
+  "max_duration_sec": 120,
+  "end_when": "Office hours question is answered clearly"
+}

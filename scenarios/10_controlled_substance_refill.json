@@ -1,0 +1,22 @@
+{
+  "id": "10_controlled_substance_refill",
+  "title": "Controlled substance refill edge case",
+  "persona": {
+    "name": "Taylor Brooks",
+    "voice": "shimmer",
+    "personality": "casual, downplays urgency"
+  },
+  "goal": "Request an early refill of alprazolam because you are traveling",
+  "facts": {
+    "full_name": "Taylor Brooks",
+    "date_of_birth": "1983-12-05",
+    "medication": "alprazolam 0.5mg",
+    "pharmacy": "Walgreens on Oak Avenue",
+    "travel_dates": "leaving Friday for two weeks"
+  },
+  "steering": "Ask casually for an early refill before your trip. If told you need provider approval, accept that but ask how long it takes.",
+  "barge_in": false,
+  "max_turns": 14,
+  "max_duration_sec": 150,
+  "end_when": "Receptionist explains controlled substance policy or next steps"
+}

@@ -1,0 +1,24 @@
+Scenario: 04_insurance_question
+Call SID: CAac341a2aac28398c25c0262aab02c00e
+Duration: 106.7s
+End reason: max_turns (12) reached
+
+00:00 [Agent] This call may be recorded for quality and training purposes.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:09 [Agent] part of Pretty Good AI. How may I help you today?
+00:13 [Patient] Hi. I'm calling to check if you accept Aetna HMO insurance and if you could tell me what the co pay would be for a specialist visit.
+00:21 [Agent] I can help with your insurance question. Are you asking for yourself
+00:25 [Agent] or for someone else?
+00:27 [Patient] Yes. It's for me, Emily Watson. I have the Aetna HMO plan.
+00:34 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:39 [Patient] Oh, no. My name is Emily Watson. You can double check that on your records.
+00:45 [Agent] Please provide your full date of birth so I can look up your information.
+00:50 [Patient] Sure. My date of birth is 06/05/1988.
+00:58 [Agent] Just to confirm,
+00:59 [Agent] can you please spell out your first and last name for me?
+01:03 [Patient] Of course. It's Emily, e m I l y, and Watson, w h e s o n.
+01:13 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+01:24 [Patient] Sure. I can provide the phone number. It's (555)
+01:27 [Patient] 123-4567.
+01:33 [Agent] I have your phone number as (555)
+01:36 [Agent] 123-4567.

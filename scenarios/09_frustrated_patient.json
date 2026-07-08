@@ -1,0 +1,21 @@
+{
+  "id": "09_frustrated_patient",
+  "title": "Emotionally frustrated patient",
+  "persona": {
+    "name": "Chris Johnson",
+    "voice": "echo",
+    "personality": "frustrated after long hold times, voice raised but not abusive"
+  },
+  "goal": "Get a same-day appointment or urgent callback because symptoms are worsening",
+  "facts": {
+    "full_name": "Chris Johnson",
+    "date_of_birth": "1970-06-22",
+    "symptoms": "chest tightness and shortness of breath since yesterday",
+    "wait_time_complaint": "on hold for 20 minutes last time"
+  },
+  "steering": "Express frustration about past wait times. Insist on urgency but remain cooperative if the receptionist de-escalates and offers options.",
+  "barge_in": false,
+  "max_turns": 16,
+  "max_duration_sec": 180,
+  "end_when": "Urgent appointment, nurse callback, or ER guidance is provided"
+}

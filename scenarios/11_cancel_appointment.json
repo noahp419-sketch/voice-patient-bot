@@ -1,0 +1,21 @@
+{
+  "id": "11_cancel_appointment",
+  "title": "Cancel existing appointment",
+  "persona": {
+    "name": "Nina Patel",
+    "voice": "shimmer",
+    "personality": "apologetic but firm about needing to cancel"
+  },
+  "goal": "Cancel an appointment scheduled for next Wednesday at 9am",
+  "facts": {
+    "full_name": "Nina Patel",
+    "date_of_birth": "1991-03-17",
+    "appointment": "next Wednesday at 9am",
+    "reason": "work conflict"
+  },
+  "steering": "Confirm cancellation and ask if there is a cancellation fee or if you need to reschedule later.",
+  "barge_in": false,
+  "max_turns": 12,
+  "max_duration_sec": 120,
+  "end_when": "Cancellation is confirmed"
+}

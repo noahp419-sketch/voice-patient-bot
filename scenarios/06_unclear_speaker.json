@@ -1,0 +1,20 @@
+{
+  "id": "06_unclear_speaker",
+  "title": "Unclear speaker who changes mind mid-sentence",
+  "persona": {
+    "name": "Pat Rivera",
+    "voice": "shimmer",
+    "personality": "scatterbrained, speaks in fragments and self-corrections"
+  },
+  "goal": "Eventually schedule or at least start scheduling a follow-up visit",
+  "facts": {
+    "full_name": "Pat Rivera",
+    "date_of_birth": "1992-11-08",
+    "reason": "follow-up for blood pressure"
+  },
+  "steering": "Start sentences then change topic mid-way (e.g., ask about hours, then switch to scheduling, then ask about parking). Still cooperate when prompted.",
+  "barge_in": false,
+  "max_turns": 16,
+  "max_duration_sec": 180,
+  "end_when": "Follow-up scheduling progresses or receptionist clarifies next steps"
+}

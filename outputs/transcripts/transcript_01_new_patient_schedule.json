@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "scenario_id": "01_new_patient_schedule",
+    "call_sid": "CAa4ca568e792ffa7d2cc30e96264e3b2c",
+    "duration_sec": 119.3521044254303,
+    "end_reason": "max_turns (16) reached",
+    "title": "New patient scheduling first appointment"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:08 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi.\n00:13 [Patient] I'm a new patient, and I'd like to schedule a general checkup for next week if possible.\n00:29 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:34 [Patient] Yes. That's right. My name is Jordan Smith. I'd like to set up an appointment for next week, preferably in the morning.\n00:42 [Agent] Thanks, Jordan. Please provide your date of birth.\n00:46 [Patient] Sure. It's 04/12/1990.\n00:53 [Agent] Thanks, Jordan. Just to confirm, you'd like to schedule a new patient consultation for a general checkup next week, preferably in the morning.\n01:01 [Agent] Is that correct?\n01:03 [Patient] Yes. That's correct. Could we find an appointment for a weekday morning next week?\n01:07 [Agent] Do you have a specific provider you'd like to see, or are you open to any available provider?\n01:12 [Patient] I'm open to any available provider as long as it's next week in the morning. Could we pin down a specific day and time?\n01:21 [Agent] Let me check morning availability for next week with any provider.\n01:24 [Agent] One moment.\n01:26 [Patient] Sure. Thank you. I'll stay on the line. Hi. I don't mind holding a little longer. But if it's easier, could we pick a specific day and time? That way I can plan my schedule.\n01:37 [Agent] It appears you already have a new patient consultation booked. I'm unable to schedule another of the same type. If you'd like to reschedule or cancel your existing appointment,\n01:47 [Agent] I can help with that. Would you like to make a change to your current appointment?\n01:51 [Patient] Actually",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.3199997,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:08",
+        "start_sec": 8.88,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.014999,
+        "speaker": "Patient",
+        "text": "Hi.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.815,
+        "speaker": "Patient",
+        "text": "I'm a new patient, and I'd like to schedule a general checkup for next week if possible.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:29",
+        "start_sec": 29.7,
+        "speaker": "Agent",
+        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:34",
+        "start_sec": 34.81,
+        "speaker": "Patient",
+        "text": "Yes. That's right. My name is Jordan Smith. I'd like to set up an appointment for next week, preferably in the morning.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:42",
+        "start_sec": 42.735,
+        "speaker": "Agent",
+        "text": "Thanks, Jordan. Please provide your date of birth.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:46",
+        "start_sec": 46.574997,
+        "speaker": "Patient",
+        "text": "Sure. It's 04/12/1990.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:53",
+        "start_sec": 53.56,
+        "speaker": "Agent",
+        "text": "Thanks, Jordan. Just to confirm, you'd like to schedule a new patient consultation for a general checkup next week, preferably in the morning.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:01",
+        "start_sec": 61.32,
+        "speaker": "Agent",
+        "text": "Is that correct?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:03",
+        "start_sec": 63.170002,
+        "speaker": "Patient",
+        "text": "Yes. That's correct. Could we find an appointment for a weekday morning next week?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:07",
+        "start_sec": 67.185,
+        "speaker": "Agent",
+        "text": "Do you have a specific provider you'd like to see, or are you open to any available provider?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:12",
+        "start_sec": 72.805,
+        "speaker": "Patient",
+        "text": "I'm open to any available provider as long as it's next week in the morning. Could we pin down a specific day and time?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:21",
+        "start_sec": 81.35,
+        "speaker": "Agent",
+        "text": "Let me check morning availability for next week with any provider.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:24",
+        "start_sec": 84.95,
+        "speaker": "Agent",
+        "text": "One moment.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:26",
+        "start_sec": 86.86,
+        "speaker": "Patient",
+        "text": "Sure. Thank you. I'll stay on the line. Hi. I don't mind holding a little longer. But if it's easier, could we pick a specific day and time? That way I can plan my schedule.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:37",
+        "start_sec": 97.845,
+        "speaker": "Agent",
+        "text": "It appears you already have a new patient consultation booked. I'm unable to schedule another of the same type. If you'd like to reschedule or cancel your existing appointment,",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:47",
+        "start_sec": 107.125,
+        "speaker": "Agent",
+        "text": "I can help with that. Would you like to make a change to your current appointment?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:51",
+        "start_sec": 111.455,
+        "speaker": "Patient",
+        "text": "Actually",
+        "channel": 1
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}

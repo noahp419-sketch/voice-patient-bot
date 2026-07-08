@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "scenario_id": "07_incomplete_information",
+    "call_sid": "CAb04c7b43b889c6a643ccbc795c2e3454",
+    "duration_sec": 123.70478367805481,
+    "end_reason": "max_turns (14) reached",
+    "title": "Patient gives incomplete information"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'd like to schedule a routine follow-up appointment, please.\n00:19 [Agent] I see you're calling from the number we have on file.\n00:22 [Agent] Are you speaking with Jordan?\n00:24 [Patient] No. This is Sam Taylor.\n00:32 [Agent] Please provide your full date of birth.\n00:35 [Patient] Sure. It's 07/15/1988.\n00:41 [Agent] Just to confirm, could you please spell your first and last name for me?\n00:46 [Patient] Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.\n00:56 [Agent] Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:08 [Patient] My number you should have on file, but the date of birth is 07/15/1988,\n01:13 [Patient] if that helps.\n01:18 [Agent] I have your phone number as (573)\n01:20 [Agent] 648-4272.\n01:25 [Agent] And your date of birth as 07/15/1988.\n01:29 [Agent] Is that correct?\n01:30 [Patient] Yes. That's correct.\n01:35 [Patient] Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?\n01:43 [Agent] I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.\n01:51 [Agent] Connecting you to a representative.\n01:53 [Agent] Please wait.",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.3999996,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:09",
+        "start_sec": 9.04,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.155,
+        "speaker": "Patient",
+        "text": "Hi. I'd like to schedule a routine follow-up appointment, please.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:19",
+        "start_sec": 19.914999,
+        "speaker": "Agent",
+        "text": "I see you're calling from the number we have on file.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:22",
+        "start_sec": 22.555,
+        "speaker": "Agent",
+        "text": "Are you speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:24",
+        "start_sec": 24.835,
+        "speaker": "Patient",
+        "text": "No. This is Sam Taylor.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:32",
+        "start_sec": 32.25,
+        "speaker": "Agent",
+        "text": "Please provide your full date of birth.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:35",
+        "start_sec": 35.1,
+        "speaker": "Patient",
+        "text": "Sure. It's 07/15/1988.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:41",
+        "start_sec": 41.595,
+        "speaker": "Agent",
+        "text": "Just to confirm, could you please spell your first and last name for me?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:46",
+        "start_sec": 46.364998,
+        "speaker": "Patient",
+        "text": "Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:56",
+        "start_sec": 56.59,
+        "speaker": "Agent",
+        "text": "Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:08",
+        "start_sec": 68.795006,
+        "speaker": "Patient",
+        "text": "My number you should have on file, but the date of birth is 07/15/1988,",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:13",
+        "start_sec": 73.755005,
+        "speaker": "Patient",
+        "text": "if that helps.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:18",
+        "start_sec": 78.285,
+        "speaker": "Agent",
+        "text": "I have your phone number as (573)",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:20",
+        "start_sec": 80.845,
+        "speaker": "Agent",
+        "text": "648-4272.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:25",
+        "start_sec": 85.479996,
+        "speaker": "Agent",
+        "text": "And your date of birth as 07/15/1988.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:29",
+        "start_sec": 89.0,
+        "speaker": "Agent",
+        "text": "Is that correct?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:30",
+        "start_sec": 90.93,
+        "speaker": "Patient",
+        "text": "Yes. That's correct.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:35",
+        "start_sec": 95.01,
+        "speaker": "Patient",
+        "text": "Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:43",
+        "start_sec": 103.015,
+        "speaker": "Agent",
+        "text": "I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:51",
+        "start_sec": 111.65638,
+        "speaker": "Agent",
+        "text": "Connecting you to a representative.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:53",
+        "start_sec": 113.65638,
+        "speaker": "Agent",
+        "text": "Please wait.",
+        "channel": 0
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}

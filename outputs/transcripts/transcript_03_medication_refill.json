@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "scenario_id": "03_medication_refill",
+    "call_sid": "CA5da639836658a781134afa650c024a7d",
+    "duration_sec": 129.8575279712677,
+    "end_reason": "max_turns (12) reached",
+    "title": "Medication refill request"
+  },
+  "transcript": {
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopedics,\n00:08 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'd like to request a refill for my lisinopril ten milligrams.\n00:20 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:25 [Patient] No. This is Robert Chen. My date of birth is nineteen seventy eight zero two twenty.\n00:33 [Agent] Just to confirm, I have your name as Robert Chen and your date of birth as 02/20/1978.\n00:41 [Agent] Is that correct? If so, could you please spell your first and last name for me?\n00:46 [Patient] Sure. It's r o b e r t, and the last name is c h e n.\n00:54 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:06 [Patient] That's fine. You can go ahead and use my name and date of birth to look up the record.\n01:12 [Agent] Let's confirm your details one more time. Please spell your first and last name and confirm your date of birth.\n01:19 [Patient] Sure.\n01:20 [Patient] The first name is Robert, r o b e r t, and the last name is Chen, c h e n. My date of birth is 02/20/1978.\n01:22 [Agent] Please spell your first and last name and confirm your date of birth for me.\n01:30 [Patient] Of course. First name, Robert, r o b e r t. Last name Chen, c h e n. And my date of birth is 02/20/1978.\n01:30 [Agent] Thank you. Could you please spell your first and last name for me?\n01:40 [Patient] Sure.\n01:40 [Agent] Thank you. Could you also spell your first name for me?\n01:41 [Patient] First name, Robert, r o b e r t. Last name Chen, c h e n.\n01:47 [Patient] Of course. It's r o b e r t.\n01:55 [Agent] I can't receive further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team.",
+    "utterances": [
+      {
+        "timestamp": "00:00",
+        "start_sec": 0.08,
+        "speaker": "Agent",
+        "text": "This call may be recorded for quality and training purposes.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:06",
+        "start_sec": 6.3999996,
+        "speaker": "Agent",
+        "text": "Thanks for calling Pivot Point Orthopedics,",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:08",
+        "start_sec": 8.88,
+        "speaker": "Agent",
+        "text": "part of Pretty Good AI. How may I help you today?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:13",
+        "start_sec": 13.3550005,
+        "speaker": "Patient",
+        "text": "Hi. I'd like to request a refill for my lisinopril ten milligrams.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:20",
+        "start_sec": 20.064999,
+        "speaker": "Agent",
+        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:25",
+        "start_sec": 25.11,
+        "speaker": "Patient",
+        "text": "No. This is Robert Chen. My date of birth is nineteen seventy eight zero two twenty.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:33",
+        "start_sec": 33.91,
+        "speaker": "Agent",
+        "text": "Just to confirm, I have your name as Robert Chen and your date of birth as 02/20/1978.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:41",
+        "start_sec": 41.365,
+        "speaker": "Agent",
+        "text": "Is that correct? If so, could you please spell your first and last name for me?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:46",
+        "start_sec": 46.644997,
+        "speaker": "Patient",
+        "text": "Sure. It's r o b e r t, and the last name is c h e n.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:54",
+        "start_sec": 54.5,
+        "speaker": "Agent",
+        "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:06",
+        "start_sec": 66.485,
+        "speaker": "Patient",
+        "text": "That's fine. You can go ahead and use my name and date of birth to look up the record.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:12",
+        "start_sec": 72.595,
+        "speaker": "Agent",
+        "text": "Let's confirm your details one more time. Please spell your first and last name and confirm your date of birth.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:19",
+        "start_sec": 79.99,
+        "speaker": "Patient",
+        "text": "Sure.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:20",
+        "start_sec": 80.87,
+        "speaker": "Patient",
+        "text": "The first name is Robert, r o b e r t, and the last name is Chen, c h e n. My date of birth is 02/20/1978.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:22",
+        "start_sec": 82.590004,
+        "speaker": "Agent",
+        "text": "Please spell your first and last name and confirm your date of birth for me.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:30",
+        "start_sec": 90.15,
+        "speaker": "Patient",
+        "text": "Of course. First name, Robert, r o b e r t. Last name Chen, c h e n. And my date of birth is 02/20/1978.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:30",
+        "start_sec": 90.91,
+        "speaker": "Agent",
+        "text": "Thank you. Could you please spell your first and last name for me?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:40",
+        "start_sec": 100.34499,
+        "speaker": "Patient",
+        "text": "Sure.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:40",
+        "start_sec": 100.985,
+        "speaker": "Agent",
+        "text": "Thank you. Could you also spell your first name for me?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:41",
+        "start_sec": 101.384995,
+        "speaker": "Patient",
+        "text": "First name, Robert, r o b e r t. Last name Chen, c h e n.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:47",
+        "start_sec": 107.3,
+        "speaker": "Patient",
+        "text": "Of course. It's r o b e r t.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:55",
+        "start_sec": 115.44306,
+        "speaker": "Agent",
+        "text": "I can't receive further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team.",
+        "channel": 0
+      }
+    ],
+    "raw_channel_count": 2
+  }
+}
