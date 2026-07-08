@@ -1,27 +1,22 @@
 Scenario: 03_medication_refill
-Call SID: CA5da639836658a781134afa650c024a7d
-Duration: 129.9s
+Call SID: CA643d544117d068077bde50b0c21713cc
+Duration: 92.5s
 End reason: max_turns (12) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
-00:06 [Agent] Thanks for calling Pivot Point Orthopedics,
-00:08 [Agent] part of Pretty Good AI. How may I help you today?
-00:13 [Patient] Hi. I'd like to request a refill for my lisinopril ten milligrams.
-00:20 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
-00:25 [Patient] No. This is Robert Chen. My date of birth is nineteen seventy eight zero two twenty.
-00:33 [Agent] Just to confirm, I have your name as Robert Chen and your date of birth as 02/20/1978.
-00:41 [Agent] Is that correct? If so, could you please spell your first and last name for me?
-00:46 [Patient] Sure. It's r o b e r t, and the last name is c h e n.
-00:54 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
-01:06 [Patient] That's fine. You can go ahead and use my name and date of birth to look up the record.
-01:12 [Agent] Let's confirm your details one more time. Please spell your first and last name and confirm your date of birth.
-01:19 [Patient] Sure.
-01:20 [Patient] The first name is Robert, r o b e r t, and the last name is Chen, c h e n. My date of birth is 02/20/1978.
-01:22 [Agent] Please spell your first and last name and confirm your date of birth for me.
-01:30 [Patient] Of course. First name, Robert, r o b e r t. Last name Chen, c h e n. And my date of birth is 02/20/1978.
-01:30 [Agent] Thank you. Could you please spell your first and last name for me?
-01:40 [Patient] Sure.
-01:40 [Agent] Thank you. Could you also spell your first name for me?
-01:41 [Patient] First name, Robert, r o b e r t. Last name Chen, c h e n.
-01:47 [Patient] Of course. It's r o b e r t.
-01:55 [Agent] I can't receive further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team.
+00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:08 [Agent] part of Puigre AI. How may I help you today?
+00:12 [Patient] Hi. I need a refill for my lisinopril ten milligram prescription.
+00:19 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:24 [Patient] No. My name is Robert Chen. My date of birth is 02/20/1978
+00:29 [Patient] in case you need it.
+00:34 [Agent] Could you please spell your first and last name to make sure I have it correct? I have your date of birth as 02/20/1978.
+00:42 [Patient] Yes. That's correct. And the name is Robert Chen, r o b e r t c h e n.
+00:51 [Agent] Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you're not sure,
+00:58 [Agent] I can confirm your name and date of birth again. Which would you prefer?
+01:03 [Patient] Let's confirm with my name and date of birth first. Robert Chen, 02/20/1978.
+01:09 [Patient] That should help.
+01:14 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.
+01:22 [Patient] Sure. I can hold
+01:22 [Agent] Connecting you to a representative.
+01:24 [Agent] Please

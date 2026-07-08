@@ -1,13 +1,13 @@
 {
   "metadata": {
     "scenario_id": "11_cancel_appointment",
-    "call_sid": "CA9733584277c19a4ef03c8fa9815752ff",
-    "duration_sec": 81.11017370223999,
+    "call_sid": "CAa860b578a731f1a652ad5cf1491cc89b",
+    "duration_sec": 125.87260913848877,
     "end_reason": "max_turns (12) reached",
     "title": "Cancel existing appointment"
   },
   "transcript": {
-    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:08 [Agent] part of Pretty Good\n00:10 [Agent] AI.\n00:11 [Patient] Hi.\n00:12 [Agent] AI. How may I help you today?\n00:12 [Patient] I need to cancel my appointment for next Wednesday at 9AM because of a work conflict.\n00:17 [Patient] Hi. Yeah. I'd like to cancel my appointment next Wednesday at nine AM. There's a work conflict. Could you help me with that?\n00:20 [Agent] I see you're calling from the number we have on file.\n00:23 [Agent] Am I speaking with Jordan?\n00:25 [Patient] I'm sorry. Just to confirm, I'm Nina Patel, and I'm calling to cancel my appointment. Could you help me with that?\n00:33 [Agent] Please provide your date of birth.\n00:36 [Patient] Sure. My date of birth is 03/17/1991.\n00:43 [Agent] Just to confirm, I have your name as Nina Patel, and your date of birth is 03/17/1991.\n00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?\n00:55 [Patient] Yes. That's correct. It's Nina Patel, n I n a, and Patel is p a t e l.\n01:04 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.\n01:12 [Patient] That's",
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Tiddit Point Orthopaedics,\n00:08 [Agent] part of Pretty Good AI. How may it all be today?\n00:12 [Patient] Hi. This is Nina Patel. I need to cancel my appointment next Wednesday at 9AM. There's a work conflict.\n00:21 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:26 [Patient] Actually, I'm Nina Patel. I just wanna confirm the cancellation for next Wednesday at 9AM. Could you help me with that?\n00:34 [Agent] Please provide your date of birth.\n00:37 [Patient] Sure. My date of birth is 03/17/1991.\n00:44 [Agent] Just to confirm, could you please spell your first and last name for me?\n00:48 [Patient] Of course. It's Nina, n I n a, Patel, p a t e l.\n00:58 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.\n01:07 [Patient] Sure. I can confirm that. My phone number is (555)\n01:11 [Patient] 123-4567.\n01:13 [Patient] Does that help?\n01:18 [Agent] I have your phone number as (555)\n01:21 [Agent] 123-4567,\n01:25 [Agent] and your date of birth as 03/17/1991.\n01:29 [Agent] Is that correct?\n01:31 [Patient] Yes. That's correct. Thank you. I'd like to confirm the cancellation now.\n01:41 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I get this started.\n01:49 [Agent] Connecting you to a representative.\n01:51 [Agent] Please wait.\n01:52 [Patient] I understand.\n01:53 [Agent] Hello. You've reached the Pretty Good AI test line. Goodbye.\n01:54 [Patient] Could you let me know how long it might take or if we can set a specific time for a callback?",
     "utterances": [
       {
         "timestamp": "00:00",
@@ -20,119 +20,168 @@
         "timestamp": "00:06",
         "start_sec": 6.3999996,
         "speaker": "Agent",
-        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "text": "Thanks for calling Tiddit Point Orthopaedics,",
         "channel": 0
       },
       {
         "timestamp": "00:08",
         "start_sec": 8.88,
         "speaker": "Agent",
-        "text": "part of Pretty Good",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:10",
-        "start_sec": 10.48,
-        "speaker": "Agent",
-        "text": "AI.",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:11",
-        "start_sec": 11.92,
-        "speaker": "Patient",
-        "text": "Hi.",
-        "channel": 1
-      },
-      {
-        "timestamp": "00:12",
-        "start_sec": 12.235,
-        "speaker": "Agent",
-        "text": "AI. How may I help you today?",
+        "text": "part of Pretty Good AI. How may it all be today?",
         "channel": 0
       },
       {
         "timestamp": "00:12",
-        "start_sec": 12.745,
+        "start_sec": 12.835,
         "speaker": "Patient",
-        "text": "I need to cancel my appointment for next Wednesday at 9AM because of a work conflict.",
+        "text": "Hi. This is Nina Patel. I need to cancel my appointment next Wednesday at 9AM. There's a work conflict.",
         "channel": 1
       },
       {
-        "timestamp": "00:17",
-        "start_sec": 17.305,
-        "speaker": "Patient",
-        "text": "Hi. Yeah. I'd like to cancel my appointment next Wednesday at nine AM. There's a work conflict. Could you help me with that?",
-        "channel": 1
-      },
-      {
-        "timestamp": "00:20",
-        "start_sec": 20.314999,
+        "timestamp": "00:21",
+        "start_sec": 21.505001,
         "speaker": "Agent",
-        "text": "I see you're calling from the number we have on file.",
+        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
         "channel": 0
       },
       {
-        "timestamp": "00:23",
-        "start_sec": 23.115,
-        "speaker": "Agent",
-        "text": "Am I speaking with Jordan?",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:25",
-        "start_sec": 25.39,
+        "timestamp": "00:26",
+        "start_sec": 26.529999,
         "speaker": "Patient",
-        "text": "I'm sorry. Just to confirm, I'm Nina Patel, and I'm calling to cancel my appointment. Could you help me with that?",
+        "text": "Actually, I'm Nina Patel. I just wanna confirm the cancellation for next Wednesday at 9AM. Could you help me with that?",
         "channel": 1
       },
       {
-        "timestamp": "00:33",
-        "start_sec": 33.31,
+        "timestamp": "00:34",
+        "start_sec": 34.2,
         "speaker": "Agent",
         "text": "Please provide your date of birth.",
         "channel": 0
       },
       {
-        "timestamp": "00:36",
-        "start_sec": 36.03,
+        "timestamp": "00:37",
+        "start_sec": 37.01,
         "speaker": "Patient",
         "text": "Sure. My date of birth is 03/17/1991.",
         "channel": 1
       },
       {
-        "timestamp": "00:43",
-        "start_sec": 43.485,
+        "timestamp": "00:44",
+        "start_sec": 44.024998,
         "speaker": "Agent",
-        "text": "Just to confirm, I have your name as Nina Patel, and your date of birth is 03/17/1991.",
+        "text": "Just to confirm, could you please spell your first and last name for me?",
         "channel": 0
       },
       {
-        "timestamp": "00:49",
-        "start_sec": 49.245,
-        "speaker": "Agent",
-        "text": "Is that correct? If so, could you please spell your first and last name for me?",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:55",
-        "start_sec": 55.0,
+        "timestamp": "00:48",
+        "start_sec": 48.275,
         "speaker": "Patient",
-        "text": "Yes. That's correct. It's Nina Patel, n I n a, and Patel is p a t e l.",
+        "text": "Of course. It's Nina, n I n a, Patel, p a t e l.",
         "channel": 1
       },
       {
-        "timestamp": "01:04",
-        "start_sec": 64.35519,
+        "timestamp": "00:58",
+        "start_sec": 58.629997,
         "speaker": "Agent",
         "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.",
         "channel": 0
       },
       {
-        "timestamp": "01:12",
-        "start_sec": 72.87518,
+        "timestamp": "01:07",
+        "start_sec": 67.69,
         "speaker": "Patient",
-        "text": "That's",
+        "text": "Sure. I can confirm that. My phone number is (555)",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:11",
+        "start_sec": 71.475,
+        "speaker": "Patient",
+        "text": "123-4567.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:13",
+        "start_sec": 73.235,
+        "speaker": "Patient",
+        "text": "Does that help?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:18",
+        "start_sec": 78.994995,
+        "speaker": "Agent",
+        "text": "I have your phone number as (555)",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:21",
+        "start_sec": 81.795,
+        "speaker": "Agent",
+        "text": "123-4567,",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:25",
+        "start_sec": 85.1,
+        "speaker": "Agent",
+        "text": "and your date of birth as 03/17/1991.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:29",
+        "start_sec": 89.5,
+        "speaker": "Agent",
+        "text": "Is that correct?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:31",
+        "start_sec": 91.490005,
+        "speaker": "Patient",
+        "text": "Yes. That's correct. Thank you. I'd like to confirm the cancellation now.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:41",
+        "start_sec": 101.115005,
+        "speaker": "Agent",
+        "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I get this started.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:49",
+        "start_sec": 109.115005,
+        "speaker": "Agent",
+        "text": "Connecting you to a representative.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:51",
+        "start_sec": 111.195,
+        "speaker": "Agent",
+        "text": "Please wait.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:52",
+        "start_sec": 112.948685,
+        "speaker": "Patient",
+        "text": "I understand.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:53",
+        "start_sec": 113.26862,
+        "speaker": "Agent",
+        "text": "Hello. You've reached the Pretty Good AI test line. Goodbye.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:54",
+        "start_sec": 114.14868,
+        "speaker": "Patient",
+        "text": "Could you let me know how long it might take or if we can set a specific time for a callback?",
         "channel": 1
       }
     ],

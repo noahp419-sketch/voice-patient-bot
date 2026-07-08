@@ -228,6 +228,7 @@ class RealtimeBridge:
                         await self._send_mark(openai_ws)
                     if self.director.on_response_done():
                         logger.info("Director ending call: %s", self.director.end_reason)
+                        await self._drain_playback()
                         self.on_end.set()
                         try:
                             await self.twilio_ws.close()
@@ -313,3 +314,16 @@ class RealtimeBridge:
                 "mark": {"name": mark_name},
             }
         )
+
+    async def _drain_playback(self, timeout_sec: float = 6.0) -> None:
+        """Wait for Twilio to finish playing buffered audio before hanging up.
+
+        response.done fires when OpenAI finishes generating audio, but Twilio may
+        still be playing it out over the phone line. Closing immediately clips the
+        final utterance mid-word, so we wait until outstanding play-completion marks
+        clear. Bounded by a timeout in case Twilio stops echoing marks.
+        """
+        loop = asyncio.get_event_loop()
+        deadline = loop.time() + timeout_sec
+        while self.mark_queue and loop.time() < deadline:
+            await asyncio.sleep(0.05)

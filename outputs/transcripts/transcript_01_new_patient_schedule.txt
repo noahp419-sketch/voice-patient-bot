@@ -1,25 +1,34 @@
 Scenario: 01_new_patient_schedule
-Call SID: CAa4ca568e792ffa7d2cc30e96264e3b2c
-Duration: 119.4s
-End reason: max_turns (16) reached
+Call SID: CAa1efabc23739f2c7137d777ce9daf888
+Duration: 200.3s
+End reason: max_duration (180s) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
-00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
+00:06 [Agent] Thanks for calling Pivot Point Orthopedics,
+00:06 [Patient] Claro.
 00:08 [Agent] part of Pretty Good AI. How may I help you today?
 00:13 [Patient] Hi.
-00:13 [Patient] I'm a new patient, and I'd like to schedule a general checkup for next week if possible.
-00:29 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
-00:34 [Patient] Yes. That's right. My name is Jordan Smith. I'd like to set up an appointment for next week, preferably in the morning.
-00:42 [Agent] Thanks, Jordan. Please provide your date of birth.
-00:46 [Patient] Sure. It's 04/12/1990.
-00:53 [Agent] Thanks, Jordan. Just to confirm, you'd like to schedule a new patient consultation for a general checkup next week, preferably in the morning.
-01:01 [Agent] Is that correct?
-01:03 [Patient] Yes. That's correct. Could we find an appointment for a weekday morning next week?
-01:07 [Agent] Do you have a specific provider you'd like to see, or are you open to any available provider?
-01:12 [Patient] I'm open to any available provider as long as it's next week in the morning. Could we pin down a specific day and time?
-01:21 [Agent] Let me check morning availability for next week with any provider.
-01:24 [Agent] One moment.
-01:26 [Patient] Sure. Thank you. I'll stay on the line. Hi. I don't mind holding a little longer. But if it's easier, could we pick a specific day and time? That way I can plan my schedule.
-01:37 [Agent] It appears you already have a new patient consultation booked. I'm unable to schedule another of the same type. If you'd like to reschedule or cancel your existing appointment,
-01:47 [Agent] I can help with that. Would you like to make a change to your current appointment?
-01:51 [Patient] Actually
+00:13 [Patient] I'm a new patient, and I'd like to schedule a first time general checkup maybe for next week in the morning.
+00:25 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:30 [Patient] Yeah. That's right. This is Jordan Smith.
+00:35 [Agent] Please provide your date of birth.
+00:37 [Patient] Sure. My date of birth is 04/12/1990.
+00:45 [Agent] Thanks, Jordan. Just to confirm, you'd like to schedule a new patient consultation for a general checkup next week in the morning. Is that correct?
+00:53 [Patient] Yes. That's correct.
+00:55 [Patient] Ideally, I'd like a weekday morning slot. Do you have any specific days available?
+01:14 [Agent] It looks like you already have a new patient consultation scheduled.
+01:18 [Agent] If you'd like, I can help you reschedule or cancel that appointment.
+01:22 [Agent] Would you like to make a change, or do you need help with something else?
+01:26 [Patient] Oh, I'm not sure about an appointment being set already. Could you tell me what date and time it's for? I'd like to confirm before making any changes.
+01:36 [Agent] I don't have access to the exact date and time of your current appointment.
+01:39 [Agent] I recommend speaking with a team member who can look up those details for you. Would you like me to connect you to live support now?
+01:47 [Patient] Actually, could we set up a new appointment now for next week in the morning or maybe suggest a specific day and time? That way I can be sure.
+01:57 [Agent] I'm unable to book another new patient consultation since there's already one scheduled for you. To move forward, I can connect you with a team member who can review your current appointment and help you set up a new one if needed.
+02:08 [Agent] Would you like to be transferred to live support?
+02:12 [Patient] Okay. Could you maybe give me a quick overview of what times might be available? I wanna make sure we find a slot that works, or should I hold off and talk to someone live?
+02:23 [Agent] Since the system won't allow me to book another new patient consultation while you have one scheduled,
+02:29 [Agent] I can't check available times for a new appointment right now. It's best to speak with a team member who can review your current booking and help you find the right slot. Would you like me to connect you to live support?
+02:41 [Patient] Could you give me a specific day, even just an example, so I can decide if that might work? If not, I might call back later.
+02:51 [Agent] I'm not able to view or offer new appointment times for a new patient consultation
+02:56 [Agent] while your current one is active. For exact options, a team member can help right away. Would you like to be connected to live support now, or would you prefer to call back later?
+03:07 [Patient] I'd prefer to go ahead and get connected to live support now so we can get this sorted out quickly. Thank you.

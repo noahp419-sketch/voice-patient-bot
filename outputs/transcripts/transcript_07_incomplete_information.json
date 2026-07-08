@@ -1,13 +1,13 @@
 {
   "metadata": {
     "scenario_id": "07_incomplete_information",
-    "call_sid": "CAb04c7b43b889c6a643ccbc795c2e3454",
-    "duration_sec": 123.70478367805481,
+    "call_sid": "CA8fd66cc4462364e4ae3ff0e9b20b7e92",
+    "duration_sec": 158.84369778633118,
     "end_reason": "max_turns (14) reached",
     "title": "Patient gives incomplete information"
   },
   "transcript": {
-    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'd like to schedule a routine follow-up appointment, please.\n00:19 [Agent] I see you're calling from the number we have on file.\n00:22 [Agent] Are you speaking with Jordan?\n00:24 [Patient] No. This is Sam Taylor.\n00:32 [Agent] Please provide your full date of birth.\n00:35 [Patient] Sure. It's 07/15/1988.\n00:41 [Agent] Just to confirm, could you please spell your first and last name for me?\n00:46 [Patient] Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.\n00:56 [Agent] Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:08 [Patient] My number you should have on file, but the date of birth is 07/15/1988,\n01:13 [Patient] if that helps.\n01:18 [Agent] I have your phone number as (573)\n01:20 [Agent] 648-4272.\n01:25 [Agent] And your date of birth as 07/15/1988.\n01:29 [Agent] Is that correct?\n01:30 [Patient] Yes. That's correct.\n01:35 [Patient] Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?\n01:43 [Agent] I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.\n01:51 [Agent] Connecting you to a representative.\n01:53 [Agent] Please wait.",
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:08 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'd like to schedule a routine follow-up appointment, please.\n00:19 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:24 [Patient] Yeah. That's right. I'm Sam. Can we set up that follow-up appointment?\n00:29 [Agent] Exact please provide your date of birth.\n00:33 [Patient] Sure. It's 07/15/1988.\n00:39 [Agent] Thanks, Anne. Just to confirm, you'd like to schedule a follow-up consultation.\n00:44 [Agent] Is that correct?\n00:46 [Patient] Yes. That's correct. I'd like to set that up.\n00:51 [Agent] Do you have a specific provider you'd like to see, or are you open to any available provider?\n00:57 [Patient] I'm open to any available provider, whatever works best.\n01:08 [Agent] We have several openings for follow-up appointments this Wednesday, July 8. Would you prefer a morning or afternoon time? I can share a few specific options.\n01:19 [Patient] Morning would be great. What times do you have available?\n01:24 [Agent] For Wednesday morning, July eighth, we have a 10AM slot available with doctor Doogie Howser. Would you like to book that time?\n01:33 [Patient] Yes. That works for me. Let's set it up for 10AM on Wednesday.\n01:42 [Agent] Your follow-up appointment is set for Wednesday,\n01:45 [Agent] July 8 at 10AM\n01:47 [Agent] with doctor Duby Hauser at Pivot Point Orthopedic.\n01:51 [Agent] Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like a text message with these details?\n02:00 [Patient] Yes. That would be helpful. Please send me a text with those details. Thanks.\n02:08 [Agent] I've sent the appointment details to your phone. If you have any other questions or need to make changes, just let me know.\n02:16 [Patient] No. That's all good. Thank you for your help.\n02:21 [Agent] You're all set, Sam. Have a great day, and we'll see you at your appointment.\n02:27 [Patient] Thanks so much. You too. Talk to you then. Goodbye.",
     "utterances": [
       {
         "timestamp": "00:00",
@@ -18,157 +18,178 @@
       },
       {
         "timestamp": "00:06",
-        "start_sec": 6.3999996,
+        "start_sec": 6.3199997,
         "speaker": "Agent",
         "text": "Thanks for calling Pivot Point Orthopaedics,",
         "channel": 0
       },
       {
-        "timestamp": "00:09",
-        "start_sec": 9.04,
+        "timestamp": "00:08",
+        "start_sec": 8.88,
         "speaker": "Agent",
         "text": "part of Pretty Good AI. How may I help you today?",
         "channel": 0
       },
       {
         "timestamp": "00:13",
-        "start_sec": 13.155,
+        "start_sec": 13.005,
         "speaker": "Patient",
         "text": "Hi. I'd like to schedule a routine follow-up appointment, please.",
         "channel": 1
       },
       {
         "timestamp": "00:19",
-        "start_sec": 19.914999,
+        "start_sec": 19.375,
         "speaker": "Agent",
-        "text": "I see you're calling from the number we have on file.",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:22",
-        "start_sec": 22.555,
-        "speaker": "Agent",
-        "text": "Are you speaking with Jordan?",
+        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
         "channel": 0
       },
       {
         "timestamp": "00:24",
-        "start_sec": 24.835,
+        "start_sec": 24.365,
         "speaker": "Patient",
-        "text": "No. This is Sam Taylor.",
+        "text": "Yeah. That's right. I'm Sam. Can we set up that follow-up appointment?",
         "channel": 1
       },
       {
-        "timestamp": "00:32",
-        "start_sec": 32.25,
+        "timestamp": "00:29",
+        "start_sec": 29.710001,
         "speaker": "Agent",
-        "text": "Please provide your full date of birth.",
+        "text": "Exact please provide your date of birth.",
         "channel": 0
       },
       {
-        "timestamp": "00:35",
-        "start_sec": 35.1,
+        "timestamp": "00:33",
+        "start_sec": 33.27,
         "speaker": "Patient",
         "text": "Sure. It's 07/15/1988.",
         "channel": 1
       },
       {
-        "timestamp": "00:41",
-        "start_sec": 41.595,
+        "timestamp": "00:39",
+        "start_sec": 39.795,
         "speaker": "Agent",
-        "text": "Just to confirm, could you please spell your first and last name for me?",
+        "text": "Thanks, Anne. Just to confirm, you'd like to schedule a follow-up consultation.",
         "channel": 0
       },
       {
-        "timestamp": "00:46",
-        "start_sec": 46.364998,
-        "speaker": "Patient",
-        "text": "Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.",
-        "channel": 1
-      },
-      {
-        "timestamp": "00:56",
-        "start_sec": 56.59,
-        "speaker": "Agent",
-        "text": "Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:08",
-        "start_sec": 68.795006,
-        "speaker": "Patient",
-        "text": "My number you should have on file, but the date of birth is 07/15/1988,",
-        "channel": 1
-      },
-      {
-        "timestamp": "01:13",
-        "start_sec": 73.755005,
-        "speaker": "Patient",
-        "text": "if that helps.",
-        "channel": 1
-      },
-      {
-        "timestamp": "01:18",
-        "start_sec": 78.285,
-        "speaker": "Agent",
-        "text": "I have your phone number as (573)",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:20",
-        "start_sec": 80.845,
-        "speaker": "Agent",
-        "text": "648-4272.",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:25",
-        "start_sec": 85.479996,
-        "speaker": "Agent",
-        "text": "And your date of birth as 07/15/1988.",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:29",
-        "start_sec": 89.0,
+        "timestamp": "00:44",
+        "start_sec": 44.195,
         "speaker": "Agent",
         "text": "Is that correct?",
         "channel": 0
       },
       {
-        "timestamp": "01:30",
-        "start_sec": 90.93,
+        "timestamp": "00:46",
+        "start_sec": 46.365,
         "speaker": "Patient",
-        "text": "Yes. That's correct.",
+        "text": "Yes. That's correct. I'd like to set that up.",
         "channel": 1
       },
       {
-        "timestamp": "01:35",
-        "start_sec": 95.01,
-        "speaker": "Patient",
-        "text": "Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?",
-        "channel": 1
-      },
-      {
-        "timestamp": "01:43",
-        "start_sec": 103.015,
+        "timestamp": "00:51",
+        "start_sec": 51.620003,
         "speaker": "Agent",
-        "text": "I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.",
+        "text": "Do you have a specific provider you'd like to see, or are you open to any available provider?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:57",
+        "start_sec": 57.72,
+        "speaker": "Patient",
+        "text": "I'm open to any available provider, whatever works best.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:08",
+        "start_sec": 68.805,
+        "speaker": "Agent",
+        "text": "We have several openings for follow-up appointments this Wednesday, July 8. Would you prefer a morning or afternoon time? I can share a few specific options.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:19",
+        "start_sec": 79.045006,
+        "speaker": "Patient",
+        "text": "Morning would be great. What times do you have available?",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:24",
+        "start_sec": 84.7,
+        "speaker": "Agent",
+        "text": "For Wednesday morning, July eighth, we have a 10AM slot available with doctor Doogie Howser. Would you like to book that time?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:33",
+        "start_sec": 93.3,
+        "speaker": "Patient",
+        "text": "Yes. That works for me. Let's set it up for 10AM on Wednesday.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:42",
+        "start_sec": 102.005005,
+        "speaker": "Agent",
+        "text": "Your follow-up appointment is set for Wednesday,",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:45",
+        "start_sec": 105.285,
+        "speaker": "Agent",
+        "text": "July 8 at 10AM",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:47",
+        "start_sec": 107.285,
+        "speaker": "Agent",
+        "text": "with doctor Duby Hauser at Pivot Point Orthopedic.",
         "channel": 0
       },
       {
         "timestamp": "01:51",
-        "start_sec": 111.65638,
+        "start_sec": 111.41,
         "speaker": "Agent",
-        "text": "Connecting you to a representative.",
+        "text": "Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like a text message with these details?",
         "channel": 0
       },
       {
-        "timestamp": "01:53",
-        "start_sec": 113.65638,
+        "timestamp": "02:00",
+        "start_sec": 120.81,
+        "speaker": "Patient",
+        "text": "Yes. That would be helpful. Please send me a text with those details. Thanks.",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:08",
+        "start_sec": 128.16501,
         "speaker": "Agent",
-        "text": "Please wait.",
+        "text": "I've sent the appointment details to your phone. If you have any other questions or need to make changes, just let me know.",
         "channel": 0
+      },
+      {
+        "timestamp": "02:16",
+        "start_sec": 136.545,
+        "speaker": "Patient",
+        "text": "No. That's all good. Thank you for your help.",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:21",
+        "start_sec": 141.78,
+        "speaker": "Agent",
+        "text": "You're all set, Sam. Have a great day, and we'll see you at your appointment.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:27",
+        "start_sec": 147.42,
+        "speaker": "Patient",
+        "text": "Thanks so much. You too. Talk to you then. Goodbye.",
+        "channel": 1
       }
     ],
     "raw_channel_count": 2

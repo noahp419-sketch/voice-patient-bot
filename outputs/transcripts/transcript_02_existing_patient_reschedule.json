@@ -1,13 +1,13 @@
 {
   "metadata": {
     "scenario_id": "02_existing_patient_reschedule",
-    "call_sid": "CA40246cc4604ee9f150c6a4a31922b099",
-    "duration_sec": 123.3276298046112,
+    "call_sid": "CAf2689a3a72c10a404c4023dcd29a4e66",
+    "duration_sec": 150.1400065422058,
     "end_reason": "max_turns (14) reached",
     "title": "Existing patient rescheduling appointment"
   },
   "transcript": {
-    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:08 [Agent] part of Pretty Good AI. How may I help you today?\n00:12 [Patient] Hi. Thanks for taking my call. I need to reschedule my appointment from this Thursday afternoon to next Monday afternoon.\n00:21 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:26 [Patient] Oh, hi. I'm actually Maria Gonzales. I just need to reschedule my appointment from Thursday to Monday afternoon.\n00:30 [Agent] Please provide your full date of birth.\n00:33 [Patient] Sure. It's nineteen eighty five zero nine zero three.\n00:41 [Agent] Just to confirm, I have your name as Maria Gonzalez\n00:45 [Agent] and your date of birth as 09/03/1985.\n00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?\n00:54 [Patient] Of course. It's n a r I a, and Gonzales is g o n z a l e z.\n01:03 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?\n01:17 [Patient] Yes. That would be great. The phone number is 555-0123.\n01:27 [Agent] I have your phone number as 555-0123\n01:31 [Agent] and your date of birth as 09/03/1985.\n01:35 [Agent] Is that correct? If so, I'll continue.\n01:38 [Agent] If not, please let me know the correct details.\n01:41 [Patient] Yes. That's correct.\n01:43 [Patient] Please go ahead.\n01:48 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.\n01:56 [Patient] Sure. Take your",
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi. I'm calling to reschedule my appointment. It's currently set for this Thursday at 2PM, and I'd like to move it to Monday afternoon next week if possible.\n00:24 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:29 [Patient] Oh, no. It's actually Maria Gonzalez.\n00:32 [Patient] I just need to get that appointment moved.\n00:36 [Agent] Thanks, Maria.\n00:37 [Agent] Please provide your date of birth.\n00:40 [Patient] Sure. My date of birth is 09/03/1985.\n00:48 [Agent] Just to confirm, I have your name as Maria Gonzalez and your date of birth as 09/03/1985.\n00:55 [Agent] Is that correct? If so, could you please spell your first and last name for me?\n00:59 [Patient] Yes. That's correct. And, sure, my first name is spelled m a r I a, and my last name is g o n z a l e z.\n01:02 [Agent] Could you please spell your first and last name for me?\n01:07 [Patient] Of course. My first name is m a r I a, and my last name is g o n z a l e z.\n01:08 [Agent] Thank you. Could you also spell your first name, Maria?\n01:13 [Patient] Sure. It's m a r I a.\n01:15 [Agent] Just to clarify, could you please spell your first name, Maria, for me?\n01:20 [Patient] Of course. It's m a r I a.\n01:28 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure,\n01:36 [Agent] I can confirm your name and date of birth again instead. Which would you prefer?\n01:41 [Patient] I'm not totally sure of the number, so let's go ahead with my name and date of birth again. That might be easier.\n01:48 [Agent] No problem. Please spell your first and last name for me one more time and confirm your date of birth.\n01:55 [Patient] Sure. My first name is m a r I a, and my last name is g o n z a l e z. And my date of birth is 09/03/1985.\n02:08 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.\n02:15 [Agent] Connecting you to a representative.\n02:18 [Agent] Please wait.\n02:19 [Patient] Okay. No problem. I'll hold on. Thank you.\n02:20 [Agent] Hello.\n02:21 [Agent] You've reached the Pretty Good AI test",
     "utterances": [
       {
         "timestamp": "00:00",
@@ -18,150 +18,206 @@
       },
       {
         "timestamp": "00:06",
-        "start_sec": 6.3199997,
+        "start_sec": 6.3999996,
         "speaker": "Agent",
-        "text": "Thanks for calling Pivot Point Orthopaedics,",
+        "text": "Thanks for calling Pivot Point Orthopedics,",
         "channel": 0
       },
       {
-        "timestamp": "00:08",
-        "start_sec": 8.88,
+        "timestamp": "00:09",
+        "start_sec": 9.04,
         "speaker": "Agent",
         "text": "part of Pretty Good AI. How may I help you today?",
         "channel": 0
       },
       {
-        "timestamp": "00:12",
-        "start_sec": 12.575001,
+        "timestamp": "00:13",
+        "start_sec": 13.485001,
         "speaker": "Patient",
-        "text": "Hi. Thanks for taking my call. I need to reschedule my appointment from this Thursday afternoon to next Monday afternoon.",
+        "text": "Hi. I'm calling to reschedule my appointment. It's currently set for this Thursday at 2PM, and I'd like to move it to Monday afternoon next week if possible.",
         "channel": 1
       },
       {
-        "timestamp": "00:21",
-        "start_sec": 21.665,
+        "timestamp": "00:24",
+        "start_sec": 24.455,
         "speaker": "Agent",
         "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
         "channel": 0
       },
       {
-        "timestamp": "00:26",
-        "start_sec": 26.6,
+        "timestamp": "00:29",
+        "start_sec": 29.49,
         "speaker": "Patient",
-        "text": "Oh, hi. I'm actually Maria Gonzales. I just need to reschedule my appointment from Thursday to Monday afternoon.",
+        "text": "Oh, no. It's actually Maria Gonzalez.",
         "channel": 1
       },
       {
-        "timestamp": "00:30",
-        "start_sec": 30.92,
-        "speaker": "Agent",
-        "text": "Please provide your full date of birth.",
-        "channel": 0
-      },
-      {
-        "timestamp": "00:33",
-        "start_sec": 33.72,
+        "timestamp": "00:32",
+        "start_sec": 32.21,
         "speaker": "Patient",
-        "text": "Sure. It's nineteen eighty five zero nine zero three.",
+        "text": "I just need to get that appointment moved.",
         "channel": 1
       },
       {
-        "timestamp": "00:41",
-        "start_sec": 41.96,
+        "timestamp": "00:36",
+        "start_sec": 36.25,
         "speaker": "Agent",
-        "text": "Just to confirm, I have your name as Maria Gonzalez",
+        "text": "Thanks, Maria.",
         "channel": 0
       },
       {
-        "timestamp": "00:45",
-        "start_sec": 45.635,
+        "timestamp": "00:37",
+        "start_sec": 37.53,
         "speaker": "Agent",
-        "text": "and your date of birth as 09/03/1985.",
+        "text": "Please provide your date of birth.",
         "channel": 0
       },
       {
-        "timestamp": "00:49",
-        "start_sec": 49.555,
+        "timestamp": "00:40",
+        "start_sec": 40.355,
+        "speaker": "Patient",
+        "text": "Sure. My date of birth is 09/03/1985.",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:48",
+        "start_sec": 48.105,
+        "speaker": "Agent",
+        "text": "Just to confirm, I have your name as Maria Gonzalez and your date of birth as 09/03/1985.",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:55",
+        "start_sec": 55.11,
         "speaker": "Agent",
         "text": "Is that correct? If so, could you please spell your first and last name for me?",
         "channel": 0
       },
       {
-        "timestamp": "00:54",
-        "start_sec": 54.4,
+        "timestamp": "00:59",
+        "start_sec": 59.81,
         "speaker": "Patient",
-        "text": "Of course. It's n a r I a, and Gonzales is g o n z a l e z.",
+        "text": "Yes. That's correct. And, sure, my first name is spelled m a r I a, and my last name is g o n z a l e z.",
         "channel": 1
       },
       {
-        "timestamp": "01:03",
-        "start_sec": 63.97,
+        "timestamp": "01:02",
+        "start_sec": 62.95,
         "speaker": "Agent",
-        "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?",
+        "text": "Could you please spell your first and last name for me?",
         "channel": 0
       },
       {
-        "timestamp": "01:17",
-        "start_sec": 77.055,
+        "timestamp": "01:07",
+        "start_sec": 67.545,
         "speaker": "Patient",
-        "text": "Yes. That would be great. The phone number is 555-0123.",
+        "text": "Of course. My first name is m a r I a, and my last name is g o n z a l e z.",
         "channel": 1
       },
       {
-        "timestamp": "01:27",
-        "start_sec": 87.73,
+        "timestamp": "01:08",
+        "start_sec": 68.87,
         "speaker": "Agent",
-        "text": "I have your phone number as 555-0123",
+        "text": "Thank you. Could you also spell your first name, Maria?",
         "channel": 0
       },
       {
-        "timestamp": "01:31",
-        "start_sec": 91.490005,
+        "timestamp": "01:13",
+        "start_sec": 73.785,
+        "speaker": "Patient",
+        "text": "Sure. It's m a r I a.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:15",
+        "start_sec": 75.545,
         "speaker": "Agent",
-        "text": "and your date of birth as 09/03/1985.",
+        "text": "Just to clarify, could you please spell your first name, Maria, for me?",
         "channel": 0
       },
       {
-        "timestamp": "01:35",
-        "start_sec": 95.41,
+        "timestamp": "01:20",
+        "start_sec": 80.07,
+        "speaker": "Patient",
+        "text": "Of course. It's m a r I a.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:28",
+        "start_sec": 88.840004,
         "speaker": "Agent",
-        "text": "Is that correct? If so, I'll continue.",
+        "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure,",
         "channel": 0
       },
       {
-        "timestamp": "01:38",
-        "start_sec": 98.21001,
+        "timestamp": "01:36",
+        "start_sec": 96.035,
         "speaker": "Agent",
-        "text": "If not, please let me know the correct details.",
+        "text": "I can confirm your name and date of birth again instead. Which would you prefer?",
         "channel": 0
       },
       {
         "timestamp": "01:41",
-        "start_sec": 101.625,
+        "start_sec": 101.645004,
         "speaker": "Patient",
-        "text": "Yes. That's correct.",
-        "channel": 1
-      },
-      {
-        "timestamp": "01:43",
-        "start_sec": 103.225,
-        "speaker": "Patient",
-        "text": "Please go ahead.",
+        "text": "I'm not totally sure of the number, so let's go ahead with my name and date of birth again. That might be easier.",
         "channel": 1
       },
       {
         "timestamp": "01:48",
-        "start_sec": 108.56306,
+        "start_sec": 108.920006,
+        "speaker": "Agent",
+        "text": "No problem. Please spell your first and last name for me one more time and confirm your date of birth.",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:55",
+        "start_sec": 115.490005,
+        "speaker": "Patient",
+        "text": "Sure. My first name is m a r I a, and my last name is g o n z a l e z. And my date of birth is 09/03/1985.",
+        "channel": 1
+      },
+      {
+        "timestamp": "02:08",
+        "start_sec": 128.405,
         "speaker": "Agent",
         "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.",
         "channel": 0
       },
       {
-        "timestamp": "01:56",
-        "start_sec": 116.47,
+        "timestamp": "02:15",
+        "start_sec": 135.925,
+        "speaker": "Agent",
+        "text": "Connecting you to a representative.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:18",
+        "start_sec": 138.005,
+        "speaker": "Agent",
+        "text": "Please wait.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:19",
+        "start_sec": 139.85481,
         "speaker": "Patient",
-        "text": "Sure. Take your",
+        "text": "Okay. No problem. I'll hold on. Thank you.",
         "channel": 1
+      },
+      {
+        "timestamp": "02:20",
+        "start_sec": 140.1448,
+        "speaker": "Agent",
+        "text": "Hello.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:21",
+        "start_sec": 141.02481,
+        "speaker": "Agent",
+        "text": "You've reached the Pretty Good AI test",
+        "channel": 0
       }
     ],
     "raw_channel_count": 2

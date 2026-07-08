@@ -1,28 +1,31 @@
 Scenario: 07_incomplete_information
-Call SID: CAb04c7b43b889c6a643ccbc795c2e3454
-Duration: 123.7s
+Call SID: CA8fd66cc4462364e4ae3ff0e9b20b7e92
+Duration: 158.8s
 End reason: max_turns (14) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
 00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
-00:09 [Agent] part of Pretty Good AI. How may I help you today?
+00:08 [Agent] part of Pretty Good AI. How may I help you today?
 00:13 [Patient] Hi. I'd like to schedule a routine follow-up appointment, please.
-00:19 [Agent] I see you're calling from the number we have on file.
-00:22 [Agent] Are you speaking with Jordan?
-00:24 [Patient] No. This is Sam Taylor.
-00:32 [Agent] Please provide your full date of birth.
-00:35 [Patient] Sure. It's 07/15/1988.
-00:41 [Agent] Just to confirm, could you please spell your first and last name for me?
-00:46 [Patient] Of course, my first name is Sam, s a m, and my last name is Taylor, t a y l o r.
-00:56 [Agent] Would you like to use your phone number to look up your records? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
-01:08 [Patient] My number you should have on file, but the date of birth is 07/15/1988,
-01:13 [Patient] if that helps.
-01:18 [Agent] I have your phone number as (573)
-01:20 [Agent] 648-4272.
-01:25 [Agent] And your date of birth as 07/15/1988.
-01:29 [Agent] Is that correct?
-01:30 [Patient] Yes. That's correct.
-01:35 [Patient] Great. Thanks for confirming. Now what day and time were you looking to schedule the follow-up?
-01:43 [Agent] I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Please stay on the line while I transfer your call.
-01:51 [Agent] Connecting you to a representative.
-01:53 [Agent] Please wait.
+00:19 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:24 [Patient] Yeah. That's right. I'm Sam. Can we set up that follow-up appointment?
+00:29 [Agent] Exact please provide your date of birth.
+00:33 [Patient] Sure. It's 07/15/1988.
+00:39 [Agent] Thanks, Anne. Just to confirm, you'd like to schedule a follow-up consultation.
+00:44 [Agent] Is that correct?
+00:46 [Patient] Yes. That's correct. I'd like to set that up.
+00:51 [Agent] Do you have a specific provider you'd like to see, or are you open to any available provider?
+00:57 [Patient] I'm open to any available provider, whatever works best.
+01:08 [Agent] We have several openings for follow-up appointments this Wednesday, July 8. Would you prefer a morning or afternoon time? I can share a few specific options.
+01:19 [Patient] Morning would be great. What times do you have available?
+01:24 [Agent] For Wednesday morning, July eighth, we have a 10AM slot available with doctor Doogie Howser. Would you like to book that time?
+01:33 [Patient] Yes. That works for me. Let's set it up for 10AM on Wednesday.
+01:42 [Agent] Your follow-up appointment is set for Wednesday,
+01:45 [Agent] July 8 at 10AM
+01:47 [Agent] with doctor Duby Hauser at Pivot Point Orthopedic.
+01:51 [Agent] Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like a text message with these details?
+02:00 [Patient] Yes. That would be helpful. Please send me a text with those details. Thanks.
+02:08 [Agent] I've sent the appointment details to your phone. If you have any other questions or need to make changes, just let me know.
+02:16 [Patient] No. That's all good. Thank you for your help.
+02:21 [Agent] You're all set, Sam. Have a great day, and we'll see you at your appointment.
+02:27 [Patient] Thanks so much. You too. Talk to you then. Goodbye.

@@ -1,24 +1,26 @@
 Scenario: 04_insurance_question
-Call SID: CAac341a2aac28398c25c0262aab02c00e
-Duration: 106.7s
+Call SID: CA7c0116a8f01b653c4f9cfaa51f1aa07a
+Duration: 107.2s
 End reason: max_turns (12) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
-00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
-00:09 [Agent] part of Pretty Good AI. How may I help you today?
-00:13 [Patient] Hi. I'm calling to check if you accept Aetna HMO insurance and if you could tell me what the co pay would be for a specialist visit.
-00:21 [Agent] I can help with your insurance question. Are you asking for yourself
-00:25 [Agent] or for someone else?
-00:27 [Patient] Yes. It's for me, Emily Watson. I have the Aetna HMO plan.
-00:34 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
-00:39 [Patient] Oh, no. My name is Emily Watson. You can double check that on your records.
-00:45 [Agent] Please provide your full date of birth so I can look up your information.
-00:50 [Patient] Sure. My date of birth is 06/05/1988.
-00:58 [Agent] Just to confirm,
-00:59 [Agent] can you please spell out your first and last name for me?
-01:03 [Patient] Of course. It's Emily, e m I l y, and Watson, w h e s o n.
-01:13 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
-01:24 [Patient] Sure. I can provide the phone number. It's (555)
-01:27 [Patient] 123-4567.
-01:33 [Agent] I have your phone number as (555)
-01:36 [Agent] 123-4567.
+00:06 [Agent] Thanks for calling Vivint Point Orthopaedics,
+00:08 [Agent] part of Pretty Good AI. How may I help you today?
+00:12 [Patient] Hi. I'm calling to find out if you accept Aetna HMO and what the co pay would be for a specialist visit.
+00:20 [Agent] I can help with your insurance question.
+00:23 [Agent] Are you asking for yourself
+00:24 [Agent] or for someone else?
+00:26 [Patient] Yes. It's for myself. My name is Emily Watson.
+00:32 [Agent] Can you please provide your date of birth?
+00:36 [Patient] Sure. It's 03/05/1990.
+00:42 [Agent] Just to confirm, I have your name as Emily Watson,
+00:45 [Agent] and your date of birth as 03/05/1990.
+00:49 [Agent] Is that correct? If so, please spell your first and last name for me.
+00:53 [Patient] Yes. That's correct. My first name is spelled e m I l y, and my last name is w a t s o n.
+01:03 [Agent] Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+01:15 [Patient] Let's go ahead and confirm my name and date of birth again. My name is Emily Watson, and my date of birth is 03/05/1990.
+01:26 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request for our team.
+01:34 [Agent] Connecting you to a representative.
+01:36 [Agent] Please wait.
+01:38 [Patient] Sure. I'll hold. Thank you.
+01:38 [Agent] Hello. You've reached the pretty good

@@ -1,13 +1,13 @@
 {
   "metadata": {
     "scenario_id": "06_unclear_speaker",
-    "call_sid": "CA6f7e016a71c12a1728d0dae880703fcf",
-    "duration_sec": 125.61053681373596,
+    "call_sid": "CA2124a489dd01042b7b7d26f076e087cd",
+    "duration_sec": 147.36792874336243,
     "end_reason": "max_turns (16) reached",
     "title": "Unclear speaker who changes mind mid-sentence"
   },
   "transcript": {
-    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi.\n00:13 [Patient] I'm calling for sorry. I need a follow-up, yeah, for my blood pressure. Can we set that up?\n00:22 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?\n00:27 [Patient] Oh, right.\n00:28 [Patient] No. This is this is Pat Rivera. Pat, I think the name might be under that.\n00:35 [Agent] Please provide your full date of birth as well, Pat.\n00:39 [Patient] Okay. It's nineteen ninety two, November eighth. That's my birth date.\n00:46 [Agent] Just to confirm, can you please spell out your first and last name for me?\n00:51 [Patient] Sure. It's Pat, p a t, Rivera, r I v e r a. That's right.\n01:00 [Agent] Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:13 [Patient] Yeah. I think using the phone number might be easiest. Could it be the one ending in 45 90, or should I confirm something else?\n01:17 [Agent] Please tell me the phone number you have on file with us.\n01:21 [Patient] Oh,\n01:22 [Patient] let me see. I think it's actually, could you help me confirm the last part of it? I might have it mixed up.\n01:29 [Agent] I have your number as (573)\n01:32 [Agent] 648-4272.\n01:35 [Agent] Is that\n01:37 [Patient] Oh, yes. I think that's the one. (573)\n01:37 [Agent] correct?\n01:40 [Patient] 648-4272.\n01:41 [Patient] Sorry. Just wanted to confirm.\n01:47 [Agent] Just to confirm, your phone number is (573)\n01:50 [Agent] 648-4272,\n01:53 [Agent] and your date of birth is 11/08/1992.\n01:56 [Agent] Is that all correct?",
+    "text": "00:00 [Agent] This call may be recorded for quality and training purposes.\n00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,\n00:09 [Agent] part of Pretty Good AI. How may I help you today?\n00:13 [Patient] Hi.\n00:14 [Patient] I'm calling for a follow-up for my blood pressure, I think. Well, actually, can you tell me the hours first?\n00:21 [Agent] Sure. Pivot Point Orthopaedics is open Monday, Tuesday, and Thursday from 9AM to 4PM,\n00:28 [Agent] Wednesday from 12PM to 7PM,\n00:31 [Agent] and Friday from 9AM to 12PM.\n00:33 [Agent] How can I help with your follow-up today?\n00:37 [Patient] Right. So I'd like to, schedule that follow-up,\n00:40 [Patient] maybe next week or oh, what about parking? Is it easy there?\n00:47 [Agent] I see you're calling from the number we have on file.\n00:50 [Agent] Am I speaking with Jordan?\n00:52 [Patient] Oh, no. It's, Pat Rivera. Sorry. I think there might have been a mix up. My birthday is nineteen ninety two eleven o eight, just to confirm.\n01:05 [Agent] Could you please spell out your first and last name for me just to make sure I have it correct?\n01:10 [Patient] Oh, sure. It's Pat, p a t, and then Rivera, r I v e r a. That's r I v e r a.\n01:20 [Agent] Would you like me to look up your record using your phone number? If so, could you tell me the number you have on file with us? If you're not sure, I can confirm your name and date of birth again. Which would you prefer?\n01:32 [Patient] Oh,\n01:33 [Patient] go ahead. Let's confirm my name and birth date first. That might help.\n01:38 [Agent] No problem.\n01:39 [Agent] Could you please spell your first and last name for me one more time and confirm your date of birth?\n01:45 [Patient] Sure. It's Pat, p a t, and Rivera, r I v e r a, and my date of birth is 11/08/1992.\n01:57 [Agent] Parking is free and available in the surface lot right in front of the building. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please\n02:08 [Agent] hold while\n02:10 [Agent] I document this for our team.\n02:12 [Patient] Oh,\n02:13 [Agent] Connecting you to a representative.\n02:13 [Patient] okay. Can I just get a rough idea of when someone might follow-up, or should I call back later?\n02:15 [Agent] Please wait.\n02:17 [Agent] Hello. You've reached the pretty",
     "utterances": [
       {
         "timestamp": "00:00",
@@ -25,184 +25,198 @@
       },
       {
         "timestamp": "00:09",
-        "start_sec": 9.2,
+        "start_sec": 9.12,
         "speaker": "Agent",
         "text": "part of Pretty Good AI. How may I help you today?",
         "channel": 0
       },
       {
         "timestamp": "00:13",
-        "start_sec": 13.065,
+        "start_sec": 13.345,
         "speaker": "Patient",
         "text": "Hi.",
         "channel": 1
       },
       {
-        "timestamp": "00:13",
-        "start_sec": 13.945,
+        "timestamp": "00:14",
+        "start_sec": 14.225,
         "speaker": "Patient",
-        "text": "I'm calling for sorry. I need a follow-up, yeah, for my blood pressure. Can we set that up?",
+        "text": "I'm calling for a follow-up for my blood pressure, I think. Well, actually, can you tell me the hours first?",
         "channel": 1
       },
       {
-        "timestamp": "00:22",
-        "start_sec": 22.075,
+        "timestamp": "00:21",
+        "start_sec": 21.904999,
         "speaker": "Agent",
-        "text": "I see you're calling from the number we have on file. Am I speaking with Jordan?",
+        "text": "Sure. Pivot Point Orthopaedics is open Monday, Tuesday, and Thursday from 9AM to 4PM,",
         "channel": 0
-      },
-      {
-        "timestamp": "00:27",
-        "start_sec": 27.3,
-        "speaker": "Patient",
-        "text": "Oh, right.",
-        "channel": 1
       },
       {
         "timestamp": "00:28",
-        "start_sec": 28.579998,
-        "speaker": "Patient",
-        "text": "No. This is this is Pat Rivera. Pat, I think the name might be under that.",
-        "channel": 1
-      },
-      {
-        "timestamp": "00:35",
-        "start_sec": 35.239998,
+        "start_sec": 28.31,
         "speaker": "Agent",
-        "text": "Please provide your full date of birth as well, Pat.",
+        "text": "Wednesday from 12PM to 7PM,",
         "channel": 0
       },
       {
-        "timestamp": "00:39",
-        "start_sec": 39.055,
-        "speaker": "Patient",
-        "text": "Okay. It's nineteen ninety two, November eighth. That's my birth date.",
-        "channel": 1
-      },
-      {
-        "timestamp": "00:46",
-        "start_sec": 46.745,
+        "timestamp": "00:31",
+        "start_sec": 31.11,
         "speaker": "Agent",
-        "text": "Just to confirm, can you please spell out your first and last name for me?",
+        "text": "and Friday from 9AM to 12PM.",
         "channel": 0
       },
       {
-        "timestamp": "00:51",
-        "start_sec": 51.31,
-        "speaker": "Patient",
-        "text": "Sure. It's Pat, p a t, Rivera, r I v e r a. That's right.",
-        "channel": 1
-      },
-      {
-        "timestamp": "01:00",
-        "start_sec": 60.64,
+        "timestamp": "00:33",
+        "start_sec": 33.91,
         "speaker": "Agent",
-        "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+        "text": "How can I help with your follow-up today?",
         "channel": 0
       },
       {
-        "timestamp": "01:13",
-        "start_sec": 73.015,
+        "timestamp": "00:37",
+        "start_sec": 37.01,
         "speaker": "Patient",
-        "text": "Yeah. I think using the phone number might be easiest. Could it be the one ending in 45 90, or should I confirm something else?",
+        "text": "Right. So I'd like to, schedule that follow-up,",
         "channel": 1
       },
       {
-        "timestamp": "01:17",
-        "start_sec": 77.945,
+        "timestamp": "00:40",
+        "start_sec": 40.575,
+        "speaker": "Patient",
+        "text": "maybe next week or oh, what about parking? Is it easy there?",
+        "channel": 1
+      },
+      {
+        "timestamp": "00:47",
+        "start_sec": 47.755,
         "speaker": "Agent",
-        "text": "Please tell me the phone number you have on file with us.",
+        "text": "I see you're calling from the number we have on file.",
         "channel": 0
       },
       {
-        "timestamp": "01:21",
-        "start_sec": 81.61,
+        "timestamp": "00:50",
+        "start_sec": 50.395,
+        "speaker": "Agent",
+        "text": "Am I speaking with Jordan?",
+        "channel": 0
+      },
+      {
+        "timestamp": "00:52",
+        "start_sec": 52.59,
+        "speaker": "Patient",
+        "text": "Oh, no. It's, Pat Rivera. Sorry. I think there might have been a mix up. My birthday is nineteen ninety two eleven o eight, just to confirm.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:05",
+        "start_sec": 65.54,
+        "speaker": "Agent",
+        "text": "Could you please spell out your first and last name for me just to make sure I have it correct?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:10",
+        "start_sec": 70.255,
+        "speaker": "Patient",
+        "text": "Oh, sure. It's Pat, p a t, and then Rivera, r I v e r a. That's r I v e r a.",
+        "channel": 1
+      },
+      {
+        "timestamp": "01:20",
+        "start_sec": 80.825,
+        "speaker": "Agent",
+        "text": "Would you like me to look up your record using your phone number? If so, could you tell me the number you have on file with us? If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+        "channel": 0
+      },
+      {
+        "timestamp": "01:32",
+        "start_sec": 92.15501,
         "speaker": "Patient",
         "text": "Oh,",
         "channel": 1
       },
       {
-        "timestamp": "01:22",
-        "start_sec": 82.65,
+        "timestamp": "01:33",
+        "start_sec": 93.035,
         "speaker": "Patient",
-        "text": "let me see. I think it's actually, could you help me confirm the last part of it? I might have it mixed up.",
+        "text": "go ahead. Let's confirm my name and birth date first. That might help.",
         "channel": 1
       },
       {
-        "timestamp": "01:29",
-        "start_sec": 89.72,
+        "timestamp": "01:38",
+        "start_sec": 98.91,
         "speaker": "Agent",
-        "text": "I have your number as (573)",
+        "text": "No problem.",
         "channel": 0
       },
       {
-        "timestamp": "01:32",
-        "start_sec": 92.04,
+        "timestamp": "01:39",
+        "start_sec": 99.875,
         "speaker": "Agent",
-        "text": "648-4272.",
+        "text": "Could you please spell your first and last name for me one more time and confirm your date of birth?",
         "channel": 0
       },
       {
-        "timestamp": "01:35",
-        "start_sec": 95.265,
-        "speaker": "Agent",
-        "text": "Is that",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:37",
-        "start_sec": 97.025,
+        "timestamp": "01:45",
+        "start_sec": 105.9,
         "speaker": "Patient",
-        "text": "Oh, yes. I think that's the one. (573)",
+        "text": "Sure. It's Pat, p a t, and Rivera, r I v e r a, and my date of birth is 11/08/1992.",
         "channel": 1
       },
       {
-        "timestamp": "01:37",
-        "start_sec": 97.505005,
+        "timestamp": "01:57",
+        "start_sec": 117.73,
         "speaker": "Agent",
-        "text": "correct?",
+        "text": "Parking is free and available in the surface lot right in front of the building. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please",
         "channel": 0
       },
       {
-        "timestamp": "01:40",
-        "start_sec": 100.145004,
+        "timestamp": "02:08",
+        "start_sec": 128.895,
+        "speaker": "Agent",
+        "text": "hold while",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:10",
+        "start_sec": 130.015,
+        "speaker": "Agent",
+        "text": "I document this for our team.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:12",
+        "start_sec": 132.7515,
         "speaker": "Patient",
-        "text": "648-4272.",
+        "text": "Oh,",
         "channel": 1
       },
       {
-        "timestamp": "01:41",
-        "start_sec": 101.985,
+        "timestamp": "02:13",
+        "start_sec": 133.375,
+        "speaker": "Agent",
+        "text": "Connecting you to a representative.",
+        "channel": 0
+      },
+      {
+        "timestamp": "02:13",
+        "start_sec": 133.8715,
         "speaker": "Patient",
-        "text": "Sorry. Just wanted to confirm.",
+        "text": "okay. Can I just get a rough idea of when someone might follow-up, or should I call back later?",
         "channel": 1
       },
       {
-        "timestamp": "01:47",
-        "start_sec": 107.665,
+        "timestamp": "02:15",
+        "start_sec": 135.215,
         "speaker": "Agent",
-        "text": "Just to confirm, your phone number is (573)",
+        "text": "Please wait.",
         "channel": 0
       },
       {
-        "timestamp": "01:50",
-        "start_sec": 110.840004,
+        "timestamp": "02:17",
+        "start_sec": 137.535,
         "speaker": "Agent",
-        "text": "648-4272,",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:53",
-        "start_sec": 113.240005,
-        "speaker": "Agent",
-        "text": "and your date of birth is 11/08/1992.",
-        "channel": 0
-      },
-      {
-        "timestamp": "01:56",
-        "start_sec": 116.76,
-        "speaker": "Agent",
-        "text": "Is that all correct?",
+        "text": "Hello. You've reached the pretty",
         "channel": 0
       }
     ],

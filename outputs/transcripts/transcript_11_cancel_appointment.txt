@@ -1,23 +1,30 @@
 Scenario: 11_cancel_appointment
-Call SID: CA9733584277c19a4ef03c8fa9815752ff
-Duration: 81.1s
+Call SID: CAa860b578a731f1a652ad5cf1491cc89b
+Duration: 125.9s
 End reason: max_turns (12) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
-00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
-00:08 [Agent] part of Pretty Good
-00:10 [Agent] AI.
-00:11 [Patient] Hi.
-00:12 [Agent] AI. How may I help you today?
-00:12 [Patient] I need to cancel my appointment for next Wednesday at 9AM because of a work conflict.
-00:17 [Patient] Hi. Yeah. I'd like to cancel my appointment next Wednesday at nine AM. There's a work conflict. Could you help me with that?
-00:20 [Agent] I see you're calling from the number we have on file.
-00:23 [Agent] Am I speaking with Jordan?
-00:25 [Patient] I'm sorry. Just to confirm, I'm Nina Patel, and I'm calling to cancel my appointment. Could you help me with that?
-00:33 [Agent] Please provide your date of birth.
-00:36 [Patient] Sure. My date of birth is 03/17/1991.
-00:43 [Agent] Just to confirm, I have your name as Nina Patel, and your date of birth is 03/17/1991.
-00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?
-00:55 [Patient] Yes. That's correct. It's Nina Patel, n I n a, and Patel is p a t e l.
-01:04 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
-01:12 [Patient] That's
+00:06 [Agent] Thanks for calling Tiddit Point Orthopaedics,
+00:08 [Agent] part of Pretty Good AI. How may it all be today?
+00:12 [Patient] Hi. This is Nina Patel. I need to cancel my appointment next Wednesday at 9AM. There's a work conflict.
+00:21 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:26 [Patient] Actually, I'm Nina Patel. I just wanna confirm the cancellation for next Wednesday at 9AM. Could you help me with that?
+00:34 [Agent] Please provide your date of birth.
+00:37 [Patient] Sure. My date of birth is 03/17/1991.
+00:44 [Agent] Just to confirm, could you please spell your first and last name for me?
+00:48 [Patient] Of course. It's Nina, n I n a, Patel, p a t e l.
+00:58 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+01:07 [Patient] Sure. I can confirm that. My phone number is (555)
+01:11 [Patient] 123-4567.
+01:13 [Patient] Does that help?
+01:18 [Agent] I have your phone number as (555)
+01:21 [Agent] 123-4567,
+01:25 [Agent] and your date of birth as 03/17/1991.
+01:29 [Agent] Is that correct?
+01:31 [Patient] Yes. That's correct. Thank you. I'd like to confirm the cancellation now.
+01:41 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I get this started.
+01:49 [Agent] Connecting you to a representative.
+01:51 [Agent] Please wait.
+01:52 [Patient] I understand.
+01:53 [Agent] Hello. You've reached the Pretty Good AI test line. Goodbye.
+01:54 [Patient] Could you let me know how long it might take or if we can set a specific time for a callback?

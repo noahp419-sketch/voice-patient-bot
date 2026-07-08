@@ -1,27 +1,35 @@
 Scenario: 02_existing_patient_reschedule
-Call SID: CA40246cc4604ee9f150c6a4a31922b099
-Duration: 123.3s
+Call SID: CAf2689a3a72c10a404c4023dcd29a4e66
+Duration: 150.1s
 End reason: max_turns (14) reached
 
 00:00 [Agent] This call may be recorded for quality and training purposes.
-00:06 [Agent] Thanks for calling Pivot Point Orthopaedics,
-00:08 [Agent] part of Pretty Good AI. How may I help you today?
-00:12 [Patient] Hi. Thanks for taking my call. I need to reschedule my appointment from this Thursday afternoon to next Monday afternoon.
-00:21 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
-00:26 [Patient] Oh, hi. I'm actually Maria Gonzales. I just need to reschedule my appointment from Thursday to Monday afternoon.
-00:30 [Agent] Please provide your full date of birth.
-00:33 [Patient] Sure. It's nineteen eighty five zero nine zero three.
-00:41 [Agent] Just to confirm, I have your name as Maria Gonzalez
-00:45 [Agent] and your date of birth as 09/03/1985.
-00:49 [Agent] Is that correct? If so, could you please spell your first and last name for me?
-00:54 [Patient] Of course. It's n a r I a, and Gonzales is g o n z a l e z.
-01:03 [Agent] Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?
-01:17 [Patient] Yes. That would be great. The phone number is 555-0123.
-01:27 [Agent] I have your phone number as 555-0123
-01:31 [Agent] and your date of birth as 09/03/1985.
-01:35 [Agent] Is that correct? If so, I'll continue.
-01:38 [Agent] If not, please let me know the correct details.
-01:41 [Patient] Yes. That's correct.
-01:43 [Patient] Please go ahead.
-01:48 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.
-01:56 [Patient] Sure. Take your
+00:06 [Agent] Thanks for calling Pivot Point Orthopedics,
+00:09 [Agent] part of Pretty Good AI. How may I help you today?
+00:13 [Patient] Hi. I'm calling to reschedule my appointment. It's currently set for this Thursday at 2PM, and I'd like to move it to Monday afternoon next week if possible.
+00:24 [Agent] I see you're calling from the number we have on file. Am I speaking with Jordan?
+00:29 [Patient] Oh, no. It's actually Maria Gonzalez.
+00:32 [Patient] I just need to get that appointment moved.
+00:36 [Agent] Thanks, Maria.
+00:37 [Agent] Please provide your date of birth.
+00:40 [Patient] Sure. My date of birth is 09/03/1985.
+00:48 [Agent] Just to confirm, I have your name as Maria Gonzalez and your date of birth as 09/03/1985.
+00:55 [Agent] Is that correct? If so, could you please spell your first and last name for me?
+00:59 [Patient] Yes. That's correct. And, sure, my first name is spelled m a r I a, and my last name is g o n z a l e z.
+01:02 [Agent] Could you please spell your first and last name for me?
+01:07 [Patient] Of course. My first name is m a r I a, and my last name is g o n z a l e z.
+01:08 [Agent] Thank you. Could you also spell your first name, Maria?
+01:13 [Patient] Sure. It's m a r I a.
+01:15 [Agent] Just to clarify, could you please spell your first name, Maria, for me?
+01:20 [Patient] Of course. It's m a r I a.
+01:28 [Agent] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure,
+01:36 [Agent] I can confirm your name and date of birth again instead. Which would you prefer?
+01:41 [Patient] I'm not totally sure of the number, so let's go ahead with my name and date of birth again. That might be easier.
+01:48 [Agent] No problem. Please spell your first and last name for me one more time and confirm your date of birth.
+01:55 [Patient] Sure. My first name is m a r I a, and my last name is g o n z a l e z. And my date of birth is 09/03/1985.
+02:08 [Agent] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.
+02:15 [Agent] Connecting you to a representative.
+02:18 [Agent] Please wait.
+02:19 [Patient] Okay. No problem. I'll hold on. Thank you.
+02:20 [Agent] Hello.
+02:21 [Agent] You've reached the Pretty Good AI test
